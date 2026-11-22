@@ -33,6 +33,7 @@ import {
   recommendPlan,
 } from "@/lib/plans/recommendationEngine";
 import { createClient } from "@/lib/supabase/client";
+import { buildSelfContainedInteractiveDemoHtml } from "@/lib/stitch/htmlBuilder";
 
 const STORAGE_KEY = "starx_design_studio_v2_session";
 
@@ -75,6 +76,7 @@ interface DesignStudioContextType {
   setDesignPreferences: (pref: Partial<DesignPreferencesData>) => void;
   // Execution
   generateDemo: () => Promise<void>;
+  setActiveArtifact: (artifact: any) => void;
   approveDesignVersion: (versionNumber: number) => void;
   submitProjectEnquiry: (notes?: string) => Promise<{ success: boolean; enquiryId?: string; error?: string }>;
   resetSession: () => void;
@@ -697,6 +699,8 @@ export function DesignStudioProvider({ children }: { children: ReactNode }) {
           industryName: (state.industrySlug || "Retail & Commerce").replace(/-/g, " ").toUpperCase(),
           divisionSlug: state.divisionSlug || "starx-web",
           divisionName: (state.divisionSlug || "StarX Web").replace(/-/g, " ").toUpperCase(),
+          solutionSlug: state.solutionSlug || "custom-platform",
+          solutionName: state.solutionName || "Custom Digital Platform",
           projectName,
           description: rawDesc.slice(0, 1900),
           platformTargets,
@@ -756,8 +760,24 @@ export function DesignStudioProvider({ children }: { children: ReactNode }) {
         generationProgress: 80,
       }));
 
-      // Artifact result from jobData
-      const artifact = jobData.artifact || {
+      // Synthesize rich self-contained fallback HTML if artifact.htmlCode is empty
+      const richHtml = jobData.artifact?.htmlCode || buildSelfContainedInteractiveDemoHtml({
+        title: projectName,
+        divisionSlug: state.divisionSlug,
+        industrySlug: state.industrySlug,
+        solutionSlug: state.solutionSlug,
+        description: rawDesc,
+        selectedFeatures,
+        planName: state.selectedPlanName || "Enterprise Architecture",
+        themePreference,
+        deviceType: "DESKTOP",
+      });
+
+      // Artifact result from jobData or synthesized preview
+      const artifact = jobData.artifact ? {
+        ...jobData.artifact,
+        htmlCode: jobData.artifact.htmlCode || richHtml,
+      } : {
         id: `art_${Date.now()}`,
         projectId,
         versionNumber: (state.artifactsHistory?.length || 0) + 1,
@@ -765,7 +785,7 @@ export function DesignStudioProvider({ children }: { children: ReactNode }) {
         deviceType: "DESKTOP",
         provider: "stitch",
         providerProjectId: jobData.job?.providerProjectId || "stitch_proj_default",
-        htmlCode: jobData.artifact?.htmlCode || `<!DOCTYPE html><html><head><title>${projectName}</title><script src="https://cdn.tailwindcss.com"></script></head><body class="bg-slate-950 text-white min-h-screen flex items-center justify-center"><div class="p-8 text-center max-w-xl border border-cyan-500/30 rounded-2xl bg-slate-900/80 shadow-2xl"><h1 class="text-3xl font-extrabold text-cyan-400 mb-4">${projectName}</h1><p class="text-slate-300 text-sm leading-relaxed mb-6">${rawDesc.slice(0, 200)}...</p><div class="flex gap-2 justify-center"><span class="px-3 py-1 bg-cyan-500/20 text-cyan-300 rounded-full text-xs font-mono">${state.divisionSlug}</span><span class="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-xs font-mono">${state.industrySlug}</span></div></div></body></html>`,
+        htmlCode: richHtml,
         isApproved: false,
         createdAt: new Date().toISOString(),
       };
@@ -789,6 +809,14 @@ export function DesignStudioProvider({ children }: { children: ReactNode }) {
       }));
     }
   }, [state]);
+
+  const setActiveArtifact = useCallback((artifact: any) => {
+    setState((prev) => ({
+      ...prev,
+      activeArtifact: artifact,
+      artifactsHistory: [artifact, ...(prev.artifactsHistory || [])],
+    }));
+  }, []);
 
   const approveDesignVersion = useCallback((versionNumber: number) => {
     setState((prev) => ({
@@ -959,6 +987,7 @@ export function DesignStudioProvider({ children }: { children: ReactNode }) {
       setDesignPreferences,
       evaluateRecommendation,
       generateDemo,
+      setActiveArtifact,
       approveDesignVersion,
       submitProjectEnquiry,
       resetSession,
@@ -996,6 +1025,7 @@ export function DesignStudioProvider({ children }: { children: ReactNode }) {
       setDesignPreferences,
       evaluateRecommendation,
       generateDemo,
+      setActiveArtifact,
       approveDesignVersion,
       submitProjectEnquiry,
       resetSession,

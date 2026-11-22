@@ -179,6 +179,8 @@ export interface DesignStudioBrief {
   industryName: string;
   divisionSlug: string;
   divisionName: string;
+  solutionSlug?: string;
+  solutionName?: string;
   projectName: string;
   description: string;
   platformTargets: string[];

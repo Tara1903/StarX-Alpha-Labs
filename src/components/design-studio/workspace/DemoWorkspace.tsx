@@ -26,7 +26,7 @@ import { EnquirySuccessView } from "./EnquirySuccessView";
 type ViewportMode = "desktop" | "tablet" | "mobile";
 
 export function DemoWorkspace() {
-  const { state, approveDesignVersion } = useDesignStudio();
+  const { state, approveDesignVersion, setActiveArtifact } = useDesignStudio();
   const [viewport, setViewport] = useState<ViewportMode>("desktop");
   const [isRevisionOpen, setIsRevisionOpen] = useState(false);
   const [revisionPrompt, setRevisionPrompt] = useState("");
@@ -75,8 +75,8 @@ export function DemoWorkspace() {
       });
 
       const data = await res.json();
-      if (data.success && data.artifact) {
-        // Updated state will reflect next version
+      if ((data.success || data.ok) && data.artifact) {
+        setActiveArtifact(data.artifact);
         setIsRevisionOpen(false);
         setRevisionPrompt("");
       }

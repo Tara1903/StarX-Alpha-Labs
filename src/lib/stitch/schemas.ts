@@ -9,6 +9,8 @@ export const DesignBriefInputSchema = z.object({
   industryName: z.string().min(1, "Industry name is required"),
   divisionSlug: z.string().min(1, "Division is required"),
   divisionName: z.string().min(1, "Division name is required"),
+  solutionSlug: z.string().optional(),
+  solutionName: z.string().optional(),
   projectName: z.string().min(2, "Project name must be at least 2 characters").max(100),
   description: z.string().min(5, "Please provide a brief problem description").max(2000),
   platformTargets: z.array(z.string()).min(1, "Select at least one platform target"),

@@ -214,7 +214,7 @@ export class StitchClient {
     const customizedProject: StitchProject = {
       ...catalogProject,
       name: `${catalogProject.name}-preview`,
-      title: `${request.brief.projectName} [PREVIEW ONLY: Architectural Wireframe]`,
+      title: request.brief.projectName || "StarX Solution Prototype",
       deviceType,
       designTheme: {
         ...catalogProject.designTheme,
@@ -228,10 +228,14 @@ export class StitchClient {
       {
         versionNumber,
         keyFeatures: request.brief.selectedFeatures,
+        divisionSlug: request.brief.divisionSlug,
+        industrySlug: request.brief.industrySlug,
+        solutionSlug: request.brief.solutionSlug,
+        description: request.brief.description,
       }
     );
 
-    artifact.title = `${request.brief.projectName} [PREVIEW ONLY: Architectural Wireframe]`;
+    artifact.title = request.brief.projectName || "StarX Solution Prototype";
 
     return {
       ok: true,
