@@ -20,10 +20,6 @@ SUPABASE_SERVICE_ROLE_KEY=<your-starx-alpha-labs-service-role-secret-key>
 
 # One-time Initial Owner Bootstrap Secret (Generate with: openssl rand -hex 32)
 STARX_BOOTSTRAP_SECRET=<your-high-entropy-bootstrap-secret>
-
-# Ecosystem Links (Optional)
-NEXT_PUBLIC_STARX_FLOW_URL=https://flow.starx.io
-NEXT_PUBLIC_STARX_ECOSYSTEM_ENABLED=true
 ```
 
 ---

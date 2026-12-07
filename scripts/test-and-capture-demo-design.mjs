@@ -1,6 +1,6 @@
 import { createRequire } from "module";
 const require = createRequire(import.meta.url);
-const { chromium } = require("C:/Web Apps/starx-flow/node_modules/playwright");
+const { chromium } = require("playwright");
 import path from "path";
 import fs from "fs";
 

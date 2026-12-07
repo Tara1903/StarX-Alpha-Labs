@@ -11,10 +11,7 @@ The enhanced platform utilizes the following environment variables:
 
 ```env
 # Public Deployment URL
-NEXT_PUBLIC_SITE_URL=https://starx-alpha-labs.vercel.app
-
-# Decoupled Product Destinations
-NEXT_PUBLIC_STARX_FLOW_URL=https://flow.starx.io
+NEXT_PUBLIC_SITE_URL=https://www.starxalphalabs.online
 
 # Dedicated StarX Alpha Labs Supabase Database
 NEXT_PUBLIC_SUPABASE_URL=https://your-labs-project.supabase.co
