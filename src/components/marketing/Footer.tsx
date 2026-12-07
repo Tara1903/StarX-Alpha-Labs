@@ -3,7 +3,6 @@ import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { SITE_CONFIG } from "@/lib/constants";
 import { BrandLogo } from "@/components/ui/BrandLogo";
-import { getStarxFlowDestinationUrl } from "@/lib/ecosystem";
 import { ArrowUpRight, Sparkles, Calculator, ShieldCheck } from "lucide-react";
 
 export function Footer() {
@@ -30,9 +29,6 @@ export function Footer() {
               {SITE_CONFIG.tagline}. We build enterprise-grade software, websites, mobile applications,
               and synchronized dual-platform combo systems for modern businesses.
             </p>
-            <div className="text-xs text-slate-400 font-mono">
-              {SITE_CONFIG.contact.address}
-            </div>
             <div className="pt-2 flex items-center gap-3">
               <Link
                 href="/project-calculator"
@@ -120,24 +116,6 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/ecosystem" className="hover:text-[#00D9FF] transition-colors text-slate-300 font-semibold flex items-center gap-1">
-                  <Sparkles className="w-3 h-3 text-[#00D9FF]" />
-                  <span>STARX Ecosystem</span>
-                </Link>
-              </li>
-              <li>
-                <a
-                  href={getStarxFlowDestinationUrl({ source: "starx_alpha_labs", campaign: "footer_solutions" })}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#00D9FF] hover:underline flex items-center gap-1 font-mono font-bold"
-                  title="STARX FLOW — Independent AI Business Operating System"
-                >
-                  <span>STARX FLOW (AI OS)</span>
-                  <ArrowUpRight className="w-3.5 h-3.5" />
-                </a>
-              </li>
-              <li>
                 <Link href="/portfolio" className="hover:text-[#00D9FF] transition-colors text-slate-400">
                   Architectural Blueprints
                 </Link>
@@ -188,9 +166,6 @@ export function Footer() {
           <div className="space-y-1 text-center sm:text-left">
             <p className="text-slate-400">
               &copy; {currentYear} {SITE_CONFIG.legalName}. All rights reserved. Build Smarter. Lead Tomorrow.
-            </p>
-            <p className="text-[10px] text-slate-500 font-mono">
-              Ecosystem Policy: STARX FLOW is an independent product operated on decoupled cloud infrastructure.
             </p>
           </div>
           <div className="flex items-center gap-4 text-[11px] text-slate-500 font-mono">

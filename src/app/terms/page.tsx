@@ -56,15 +56,7 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-lg font-bold text-white">4. Independent Platform Operation</h2>
-              <p>
-                StarX Alpha Labs operates independently from STARX FLOW. Contracting for services with StarX Alpha Labs does not create any license,
-                obligation, or liability regarding STARX FLOW software, and vice versa.
-              </p>
-            </section>
-
-            <section className="space-y-2">
-              <h2 className="text-lg font-bold text-white">5. Governing Law & Jurisdiction</h2>
+              <h2 className="text-lg font-bold text-white">4. Governing Law & Jurisdiction</h2>
               <p>
                 Unless modified by an executed Master Services Agreement, these terms shall be interpreted in accordance with the applicable
                 commercial laws of the jurisdiction specified in the primary Statement of Work.

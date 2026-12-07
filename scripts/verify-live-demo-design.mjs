@@ -29,7 +29,7 @@ async function run() {
         divisionName: "StarX Apps",
         solutionSlug: "consumer-mobile-app",
         solutionName: "Enterprise Mobile & Web Platform",
-        projectName: "StarX Flow",
+        projectName: "Northstar Logistics",
         description: "I need a multi-tenant B2B SaaS analytics platform allowing enterprise teams to track operational KPIs, run cohort analyses, and generate PDF executive digests....",
         platformTargets: ["Web Desktop", "Mobile Responsive", "Android Native"],
         selectedFeatures: [
@@ -43,8 +43,8 @@ async function run() {
         modelPreference: "GEMINI_3_8_FLASH",
       },
       contact: {
-        name: "Taranjit Singh",
-        email: "taranjit@starxflow.com",
+        name: "Alex Morgan",
+        email: "demo@example.com",
         phone: "+91 9876543210",
         sessionId: "sess_verify_live_fix",
       },
@@ -63,7 +63,7 @@ async function run() {
       projectId: projectData.project?.id,
       modelId: "GEMINI_3_8_FLASH",
       deviceType: "DESKTOP",
-      customPrompt: "Design high-fidelity dashboard for StarX Flow",
+      customPrompt: "Design high-fidelity dashboard for Northstar Logistics",
     }),
   });
 
@@ -86,8 +86,8 @@ async function run() {
       currentStep: 16,
       completedSteps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
       isRestoring: false,
-      account: { fullName: "Taranjit Singh", email: "taranjit@starxflow.com", isAuthenticated: true },
-      profile: { fullName: "Taranjit Singh", countryCode: "+91", mobileNumber: "9876543210", companyName: "StarX Flow", projectType: "business" },
+      account: { fullName: "Alex Morgan", email: "demo@example.com", isAuthenticated: true },
+      profile: { fullName: "Alex Morgan", countryCode: "+91", mobileNumber: "9876543210", companyName: "Northstar Logistics", projectType: "business" },
       divisionSlug: "starx-apps",
       industrySlug: "technology",
       solutionSlug: "consumer-mobile-app",
@@ -115,8 +115,8 @@ async function run() {
       calculatedPriceINR: 6499,
       calculatedPriceUSD: 79,
       preferences: {
-        productName: "StarX Flow",
-        brandName: "StarX Flow",
+        productName: "Northstar Logistics",
+        brandName: "Northstar Logistics",
         primaryColor: "#00D9FF",
         secondaryColor: "#087BFF",
         accentColor: "#E52BFF",
@@ -147,8 +147,8 @@ async function run() {
       requirementSpecification: { isConfirmed: true },
       configuredFeatures: { included: [], addons: [], upgrades: [], custom: [] },
       designPreferences: {
-        productName: "StarX Flow",
-        brandName: "StarX Flow",
+        productName: "Northstar Logistics",
+        brandName: "Northstar Logistics",
         primaryColor: "#00D9FF",
         designStyle: "liquid-glass",
         typography: "Plus Jakarta Sans",

@@ -122,11 +122,9 @@ export default function AboutPage() {
                   <h3 className="text-2xl font-extrabold text-white">Hari Singh</h3>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Directing software architecture, real-time visual computing, and decoupled cloud ecosystems from our engineering headquarters in Indore, Madhya Pradesh, India. Focused on delivering high-performance digital platforms with measurable business outcomes.
+                  Directing software architecture, real-time visual computing, and cloud engineering systems. Focused on delivering high-performance digital platforms with measurable business outcomes.
                 </p>
                 <div className="pt-2 flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs font-mono text-slate-400">
-                  <span>📍 Shop No. 6, Giriraj Villa, Near Tapti Parisar, Indore</span>
-                  <span>•</span>
                   <span>📞 +91 9660937033</span>
                 </div>
               </div>

@@ -37,17 +37,7 @@ To deliver depth of technical specialization while maintaining end-to-end archit
 
 ---
 
-## 3. Strict Ecosystem Separation: StarX Alpha Labs & STARX FLOW
-
-**StarX Alpha Labs** operates in coordination with, but in complete architectural and commercial independence from, **STARX FLOW**:
-
-- **StarX Alpha Labs**: Bespoke software engineering, custom enterprise codebases, and tailored technology platforms.
-- **STARX FLOW**: An independent commercial business automation platform providing turnkey AI receptionists, CRM automation, and omnichannel messaging.
-- **Architectural Boundary**: 100% decoupled databases, isolated authentication providers, independent hosting environments, and distinct legal/administrative ownership. Zero customer data or tokens are ever shared across boundaries.
-
----
-
-## 4. Technology Stack
+## 3. Technology Stack
 
 - **Framework**: [Next.js 16.4.6](https://nextjs.org/) (App Router with Turbopack)
 - **Runtime**: [React 19.0.0](https://react.dev/)

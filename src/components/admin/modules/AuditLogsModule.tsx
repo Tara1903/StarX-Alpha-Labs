@@ -41,9 +41,9 @@ export function AuditLogsModule({ onShowToast }: AuditLogsModuleProps) {
     {
       id: "log-2",
       adminEmail: "architect@starx-alpha-labs.com",
-      action: "ecosystem_target_url_updated",
-      resourceType: "ecosystem_linkage",
-      metadata: { newUrl: "https://starx-flow.runs-on.dev/" },
+      action: "design_studio_gateway_verified",
+      resourceType: "design_studio",
+      metadata: { target: "https://www.starxalphalabs.online/design-studio" },
       ipAddress: "103.21.244.18",
       timestamp: "2026-11-11 14:50:35",
     },

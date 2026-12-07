@@ -24,13 +24,11 @@ export function BusinessSettingsModule({ onShowToast }: BusinessSettingsModulePr
     tagline: SITE_CONFIG.tagline,
     founderName: SITE_CONFIG.founder.name,
     founderRole: SITE_CONFIG.founder.designation,
-    address: SITE_CONFIG.contact.address,
     phone: SITE_CONFIG.contact.phone,
     whatsapp: SITE_CONFIG.contact.whatsapp,
     whatsappUrl: SITE_CONFIG.contact.whatsappUrl,
     companyEmail: "", // Explicitly empty until configured by user
     adminNotificationEmail: "admin@starxalphalabs.com",
-    starxFlowTargetUrl: "https://starx-flow.runs-on.dev/",
   });
 
   const handleSave = (e: React.FormEvent) => {
@@ -95,16 +93,6 @@ export function BusinessSettingsModule({ onShowToast }: BusinessSettingsModulePr
                 className="w-full px-3 py-2 rounded-xl bg-[#08183A] border border-white/10 text-xs text-white"
               />
             </div>
-          </div>
-
-          <div>
-            <label className="block text-xs font-mono text-slate-400 mb-1">Official Headquarters Address</label>
-            <input
-              type="text"
-              value={config.address}
-              onChange={(e) => setConfig({ ...config, address: e.target.value })}
-              className="w-full px-3 py-2 rounded-xl bg-[#08183A] border border-white/10 text-xs text-white"
-            />
           </div>
         </div>
 
@@ -189,36 +177,6 @@ export function BusinessSettingsModule({ onShowToast }: BusinessSettingsModulePr
                 Destination for automatic new lead alerts.
               </span>
             </div>
-          </div>
-        </div>
-
-        {/* 4. Decoupled Ecosystem Target URL */}
-        <div className="p-6 rounded-3xl bg-[#071638]/90 border border-white/10 space-y-4">
-          <div className="flex items-center justify-between pb-3 border-b border-white/10">
-            <div>
-              <h2 className="text-sm font-bold text-white flex items-center gap-2">
-                <ExternalLink className="w-4 h-4 text-[#00D9FF]" />
-                <span>Decoupled Ecosystem Destination</span>
-              </h2>
-              <p className="text-[11px] text-slate-400">
-                Independent product endpoint for STARX FLOW
-              </p>
-            </div>
-          </div>
-
-          <div>
-            <label className="block text-xs font-mono text-slate-400 mb-1">
-              STARX FLOW Production Target URL
-            </label>
-            <input
-              type="url"
-              value={config.starxFlowTargetUrl}
-              onChange={(e) => setConfig({ ...config, starxFlowTargetUrl: e.target.value })}
-              className="w-full px-3 py-2 rounded-xl bg-[#08183A] border border-white/10 text-xs text-white font-mono"
-            />
-            <span className="text-[10px] text-slate-400 mt-1 block">
-              Configured destination: <code>https://starx-flow.runs-on.dev/</code> (Strictly decoupled, zero shared DB).
-            </span>
           </div>
         </div>
 

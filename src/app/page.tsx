@@ -4,7 +4,6 @@ import { DivisionsSection } from "@/components/marketing/DivisionsSection";
 import { IndustriesSection } from "@/components/marketing/IndustriesSection";
 import { DesignStudioShowcaseSection } from "@/components/marketing/DesignStudioShowcaseSection";
 import { WhyChooseUsSection } from "@/components/marketing/WhyChooseUsSection";
-import { StarxFlowSection } from "@/components/marketing/StarxFlowSection";
 import { PersonalizedDemoSection } from "@/components/marketing/PersonalizedDemoSection";
 import { FinalCTA } from "@/components/marketing/FinalCTA";
 import { Footer } from "@/components/marketing/Footer";
@@ -46,10 +45,7 @@ export default function HomePage() {
         {/* 5. Why Choose STARX ALPHA LABS? (6 Strategic Pillars) */}
         <WhyChooseUsSection />
 
-        {/* 6. STARX FLOW — Flagship Independent AI Business Operating System */}
-        <StarxFlowSection />
-
-        {/* 7. Technical Consultation & Scoping Request (Validated Conversion Engine) */}
+        {/* 6. Technical Consultation & Scoping Request (Validated Conversion Engine) */}
         <PersonalizedDemoSection />
 
         {/* 8. Have a Project in Mind? (Final Project CTA) */}

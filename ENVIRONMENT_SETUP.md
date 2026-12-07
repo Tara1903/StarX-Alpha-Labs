@@ -39,8 +39,6 @@ npm run start
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project API gateway | Client & Server | `https://your-project.supabase.co` |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Public anonymous access key | Client & Server | `eyJhb...` |
 | `SUPABASE_SERVICE_ROLE_KEY` | Elevated server-only admin key | **Server Only** | `secret_...` |
-| `NEXT_PUBLIC_STARX_FLOW_URL` | STARX FLOW ecosystem destination | Client & Server | `https://flow.starx.io` |
-| `NEXT_PUBLIC_STARX_ECOSYSTEM_ENABLED` | Feature flag for ecosystem linkage | Client & Server | `true` |
 
 > [!CAUTION]
 > Never commit `.env.local` or expose `SUPABASE_SERVICE_ROLE_KEY` to any client-side bundle.

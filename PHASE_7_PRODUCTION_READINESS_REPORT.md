@@ -45,7 +45,7 @@ All 426 application routes compile and render cleanly with Next.js 16 (Turbopack
 - **Single Source of Truth**: All business metadata is strictly centralized in `src/lib/constants.ts`:
   - **Company**: STARX ALPHA LABS
   - **Founder & Tech Lead**: Hari Singh
-  - **Headquarters**: Shop No. 6, Giriraj Villa, Near Tapti Parisar, Indore, Madhya Pradesh, India
+  - **Headquarters**: [Private Address Removed]
   - **Direct Contact / WhatsApp**: `+91 9660937033`
   - **Email**: Fake emails have been completely eliminated from the public UI.
 - **Conversion Engines**:

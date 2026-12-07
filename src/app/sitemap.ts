@@ -17,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/project-calculator",
     "/pricing",
     "/services",
-    "/ecosystem",
     "/portfolio",
     "/about",
     "/blog",

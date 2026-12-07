@@ -83,7 +83,7 @@
   - Company: **STARX ALPHA LABS**
   - Tagline: **Build Smarter. Lead Tomorrow.**
   - Founder & Tech Lead: **Hari Singh**
-  - Address: **Shop No. 6, Giriraj Villa, Near Tapti Parisar, Indore, Madhya Pradesh, India**
+  - Address: **[Private Address Removed]**
   - Phone & WhatsApp: **+91 9660937033** (`https://wa.me/919660937033`)
   - Public Company Email: **Completely hidden / omitted** (zero fake emails).
 - **Cleansed References**:

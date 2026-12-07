@@ -14,7 +14,6 @@ export async function GET() {
       next: "16.4.6",
       react: "19.0.0",
       supabaseConfigured: Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL),
-      starxFlowLinkConfigured: Boolean(process.env.NEXT_PUBLIC_STARX_FLOW_URL),
     },
   });
 }

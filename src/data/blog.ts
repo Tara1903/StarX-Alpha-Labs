@@ -77,17 +77,16 @@ Never send customer proprietary data to public model training queues. Enterprise
     content: `
 ### Strategic Boundary Definition
 
-Every growing enterprise eventually faces the build-versus-buy trade-off. Attempting to build standard operational tools (like CRMs, phone receptionists, and messaging inboxes) from scratch leads to massive maintenance overhead.
+Every growing enterprise eventually faces the build-versus-buy trade-off. Attempting to engineer commoditized back-office utilities from scratch can introduce unnecessary maintenance overhead.
 
 Conversely, attempting to force unique operational workflows into rigid generic software templates results in lost competitive advantage.
 
-### The Decoupled Ecosystem Model
+### The Architecture Model
 
-This is why the StarX ecosystem enforces a strict separation:
-- **StarX Alpha Labs** builds custom proprietary platforms, bespoke customer dashboards, and high-concurrency digital commerce engines.
-- **STARX FLOW** handles off-the-shelf operational automation: AI receptionists, customer messaging, and automated CRM follow-ups.
+This is why custom engineering teams establish clear boundaries:
+- **StarX Alpha Labs** builds custom proprietary platforms, bespoke customer dashboards, and high-concurrency digital commerce engines tailored to each client's intellectual property and workflows.
 
-By keeping both platforms completely independent, organizations preserve technical agility while eliminating architectural bloat.
+By keeping proprietary engineering cleanly separated from third-party off-the-shelf utilities, organizations preserve technical agility while eliminating architectural bloat.
     `,
   },
 ];

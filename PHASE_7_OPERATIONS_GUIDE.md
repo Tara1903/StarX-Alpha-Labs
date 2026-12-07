@@ -111,4 +111,4 @@ The platform exposes an automated health check at:
 ### 7. Emergency Contacts
 - **Founder & Technical Lead**: Hari Singh
 - **Phone / WhatsApp**: +91 9660937033 (`https://wa.me/919660937033`)
-- **Headquarters**: Shop No. 6, Giriraj Villa, Near Tapti Parisar, Indore, Madhya Pradesh, India
+- **Headquarters**: [Private Address Removed]

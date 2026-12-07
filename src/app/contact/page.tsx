@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/Textarea";
 import { Select } from "@/components/ui/Select";
 import { FormField } from "@/components/ui/FormField";
 import { SITE_CONFIG } from "@/lib/constants";
-import { ArrowRight, Phone, MapPin, ShieldAlert, CheckCircle2, AlertCircle, Info, MessageSquare, ExternalLink, User } from "lucide-react";
+import { ArrowRight, Phone, ShieldAlert, CheckCircle2, AlertCircle, Info, MessageSquare, ExternalLink, User } from "lucide-react";
 
 export default function ContactPage() {
   const [fullName, setFullName] = React.useState("");
@@ -273,17 +273,6 @@ export default function ContactPage() {
                           <span>Connect on WhatsApp ({SITE_CONFIG.contact.whatsapp})</span>
                           <ExternalLink className="w-3 h-3" />
                         </a>
-                      </div>
-                    </div>
-
-                    {/* Physical Headquarters */}
-                    <div className="flex items-start gap-3">
-                      <MapPin className="w-4 h-4 text-[#00D9FF] shrink-0 mt-0.5" />
-                      <div>
-                        <span className="text-slate-400 block font-mono">Engineering Headquarters:</span>
-                        <span className="font-semibold text-white leading-relaxed">
-                          {SITE_CONFIG.contact.address}
-                        </span>
                       </div>
                     </div>
                   </div>

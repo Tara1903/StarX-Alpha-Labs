@@ -10,15 +10,10 @@ export const SITE_CONFIG = {
     name: "Hari Singh",
     designation: "Founder & Tech Lead",
   },
-  ecosystem: {
-    starxFlowUrl: process.env.NEXT_PUBLIC_STARX_FLOW_URL || "https://starx-flow.runs-on.dev/",
-    starxFlowLabel: "STARX FLOW — Business Automation & AI",
-  },
   contact: {
     phone: "+91 9660937033",
     whatsapp: "+91 9660937033",
     whatsappUrl: "https://wa.me/919660937033",
-    address: "Shop No. 6, Giriraj Villa, Near Tapti Parisar, Indore, Madhya Pradesh, India",
     // Public company email is NOT PROVIDED YET. Omitted completely per specification.
     email: null,
     sales: null,

@@ -96,7 +96,7 @@ const TAB_TITLES: Record<AdminTabId, { title: string; subtitle: string }> = {
   },
   settings: {
     title: "Business Profile & System Settings",
-    subtitle: "Company identity, contact channels, Indore headquarters, and ecosystem linkage.",
+    subtitle: "Company identity, contact channels, and platform configuration.",
   },
   team: {
     title: "Admin Team & Role Permissions",

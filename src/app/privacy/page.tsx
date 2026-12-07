@@ -74,8 +74,7 @@ export default function PrivacyPage() {
             <section className="space-y-2">
               <h2 className="text-lg font-bold text-white">5. Contact Information</h2>
               <p>
-                Inquiries regarding data protection, privacy requests, or algorithmic security should be addressed in writing to:{" "}
-                <span className="font-semibold text-white">{SITE_CONFIG.contact.address}</span>, or submitted directly via our{" "}
+                Inquiries regarding data protection, privacy requests, or algorithmic security should be submitted directly via our{" "}
                 <a href="/contact" className="text-[#32A9E8] hover:underline font-semibold">
                   Secure Enterprise Contact Desk
                 </a>{" "}

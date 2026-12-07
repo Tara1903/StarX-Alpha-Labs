@@ -711,7 +711,7 @@ export function DesignStudioProvider({ children }: { children: ReactNode }) {
         },
         contact: {
           name: state.profile.fullName || state.account.fullName || "StarX Client",
-          email: state.account.email || "client@starxflow.com",
+          email: state.account.email || "client@example.com",
           phone: `${state.profile.countryCode} ${state.profile.mobileNumber}`.trim() || "+91 9876543210",
           sessionId: state.sessionId,
         },

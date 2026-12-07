@@ -226,7 +226,7 @@ export function DemoWorkspace() {
             </div>
 
             <div className="flex-1 max-w-sm mx-4 px-3 py-1 rounded-lg bg-black/50 border border-white/5 text-[11px] text-zinc-400 font-mono text-center truncate">
-              https://demo.starxflow.com/{state.industrySlug}/{state.solutionSlug}
+              https://preview.starxalphalabs.online/{state.industrySlug}/{state.solutionSlug}
             </div>
 
             <div className="text-[10px] font-mono text-cyan-400/80">

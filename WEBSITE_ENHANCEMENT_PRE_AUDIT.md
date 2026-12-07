@@ -53,7 +53,7 @@ A comprehensive pre-implementation audit was conducted on the existing StarX Alp
 | **Company Name** | StarX Alpha Labs | **STARX ALPHA LABS** |
 | **Tagline** | Technology & Software Engineering | **Build Smarter. Lead Tomorrow.** |
 | **Founder & Tech Lead** | Unspecified | **Hari Singh** |
-| **Registered Address** | One World Trade Center, Floor 72, New York, NY 10007 | **Shop No. 6, Giriraj Villa, Near Tapti Parisar, Indore, Madhya Pradesh, India** |
+| **Registered Address** | One World Trade Center, Floor 72, New York, NY 10007 | **[Private Address Removed]** |
 | **Phone & WhatsApp** | +1 (800) 555-STARX | **+91 9660937033** (`https://wa.me/919660937033`) |
 | **Public Email** | contact@starxalphalabs.io | **HIDDEN / OMITTED** (No public company email provided yet; zero fabricated emails permitted). |
 

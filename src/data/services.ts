@@ -342,8 +342,8 @@ export const SERVICES_DATA: ServiceItem[] = [
     startingPrice: "$9,500",
     faqs: [
       {
-        question: "Is this the same as STARX FLOW?",
-        answer: "No. STARX FLOW provides general-purpose business automations like AI receptionists and CRM workflows. STARX AI builds bespoke, deep AI architectures integrated directly into custom proprietary software.",
+        question: "How are custom AI integrations architected for reliability?",
+        answer: "We implement schema-validated outputs, retrieval citations over your private documents, and automated fallback guardrails directly inside your custom application.",
       },
       {
         question: "Is our proprietary company data safe?",
