@@ -333,7 +333,7 @@ While StarX Alpha Labs provides bespoke engineering and custom software services
 - **Strict Technological Isolation:**
   - **Zero Shared Database:** StarX Alpha Labs uses a dedicated Supabase instance. [External Product] utilizes completely separate database infrastructure.
   - **Zero Shared Authentication:** No user credentials, customer sessions, auth tokens, or JWT signing secrets are shared across the two systems.
-  - **Decoupled Deployment:** StarX Alpha Labs runs on `https://www.starxalphalabs.online/`. [External Product] is deployed independently on `[removed external product URL]` (with DNS alias `https://flow.starx.io/`).
+  - **Decoupled Deployment:** StarX Alpha Labs runs on `https://www.starxalphalabs.online/`. [External Product] is deployed independently on `[removed external product URL]` (with DNS alias `[removed external URL]`).
 - **Contextual Discovery & In-App Showcase:**
   - On the StarX Alpha Labs homepage, Section 6 (`external-productSection.tsx`) features a simulated interactive cockpit demonstration of [External Product] (displaying a simulated WhatsApp CRM chat, automated invoice follow-up flow, and platform pulse).
   - Outbound links use the helper `getexternal-productDestinationUrl` in `src/lib/ecosystem.ts`, appending non-sensitive marketing attribution parameters (`utm_source=starx_alpha_labs&utm_campaign=homepage_flagship_product`).

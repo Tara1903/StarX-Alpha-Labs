@@ -18,7 +18,7 @@ All requirements have been met, verified, type-checked, linted, and compiled int
 ### 2. Existing Ecosystem Architecture
 The StarX ecosystem is structured on strict architectural boundaries:
 - **StarX Alpha Labs**: Primary enterprise website, custom software engineering divisions, bespoke WebGL 3D environments, 160+ interactive demos, self-service project calculator, and dedicated Supabase customer/admin portals.
-- **[External Product]**: An independent commercial SaaS platform providing an out-of-the-box AI operating system (24/7 AI receptionist, WhatsApp automation, lead management CRM, and operational workflows) hosted autonomously at `https://flow.starx.io`.
+- **[External Product]**: An independent commercial SaaS platform providing an out-of-the-box AI operating system (24/7 AI receptionist, WhatsApp automation, lead management CRM, and operational workflows) hosted autonomously at `[removed external URL]`.
 - **Relationship**: Decoupled discovery and contextual navigation only. Zero shared backend dependencies.
 
 ---
@@ -37,7 +37,7 @@ A typed, centralized product registry was established in [`src/data/ecosystem.ts
   - Preserved responsive desktop layout and existing dropdown labels (`Solutions ▾`, `Industries ▾`, `Company ▾`).
 - **Mobile Navigation Drawer**:
   - Added `/ecosystem` to the mobile navigation menu.
-  - Added a direct external action button: `[External Product] (AI OS) ↗` linking to `https://flow.starx.io` with `target="_blank" rel="noopener noreferrer"`.
+  - Added a direct external action button: `[External Product] (AI OS) ↗` linking to `[removed external URL]` with `target="_blank" rel="noopener noreferrer"`.
 
 ---
 

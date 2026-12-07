@@ -86,7 +86,7 @@ The codebase currently comprises **45 page routes** and **50 backend API routes*
 
 ### 2. External Integrations
 - **Google Stitch:** Connected via local MCP server with full permissions. Tested and verified via `list_projects` with existing live project records.
-- **[External Product]:** Independent AI Business Operating System ([https://flow.starx.io/](https://flow.starx.io/)). Decoupled architecture strictly preserved (zero shared database, zero shared credentials).
+- **[External Product]:** Independent AI Business Operating System ([[removed external URL]]([removed external URL])). Decoupled architecture strictly preserved (zero shared database, zero shared credentials).
 - **UPI Gateway:** Fully wired with HMAC-SHA256 signature verification in `src/lib/payment-gateway/client.ts`.
 - **Email:** Currently missing external email transport (Resend/Sendgrid) — identified as a high-priority integration.
 
