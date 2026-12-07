@@ -22,7 +22,7 @@ Clients visit the central StarX Alpha Labs portal to explore engineering capabil
 3. **Dual Client Entry Paths:**
    - **Path A (Direct Quotation):** Select capability → Submit detailed requirements → Architect review → Formal proposal → Approval & payment → Engineering delivery.
    - **Path B (Design Studio):** Describe idea → AI-assisted design concepts generated via Google Stitch → Revision and refinement → StarX feasibility review → Scope and quotation → Approval & payment → Engineering delivery.
-4. **Decoupled Flagship (STARX FLOW):** STARX FLOW remains an independent commercial AI Business Operating System deployed on separate infrastructure ([https://flow.starx.io/](https://flow.starx.io/)) with zero shared database or auth credentials.
+4. **Decoupled Flagship ([External Product]):** [External Product] remains an independent commercial AI Business Operating System deployed on separate infrastructure ([https://flow.starx.io/](https://flow.starx.io/)) with zero shared database or auth credentials.
 
 ---
 

@@ -13,7 +13,7 @@
 ### 1. Executive Summary
 Phase 7 represents the final stabilization, launch hardening, and operational readiness phase for **StarX Alpha Labs**. Operating on the existing live Vercel production deployment (`https://starx-alpha-labs.vercel.app/`), the platform has been thoroughly inspected, hardened, tested, and documented.
 
-All 426 application routes compile and render cleanly with Next.js 16 (Turbopack). The application enforces strict enterprise security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options), shields administrative and customer routes from search engine indexing, features an authentic 3D WebGL hardware centerpiece seamlessly integrated into the page background, provides a complete video showcase and personalized demo conversion engine, and preserves strict decoupling from the independent **STARX FLOW** product infrastructure.
+All 426 application routes compile and render cleanly with Next.js 16 (Turbopack). The application enforces strict enterprise security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options), shields administrative and customer routes from search engine indexing, features an authentic 3D WebGL hardware centerpiece seamlessly integrated into the page background, provides a complete video showcase and personalized demo conversion engine, and preserves strict decoupling from the independent **[External Product]** product infrastructure.
 
 ---
 
@@ -54,11 +54,11 @@ All 426 application routes compile and render cleanly with Next.js 16 (Turbopack
   - **Agency Partnerships**: Dedicated `/agency-partnership` portal with white-label delivery terms, margin calculators, and validated application pipeline.
   - **Commercial Payment Architecture**: Clarified that StarX Alpha Labs operates on contract-based milestone invoices (e.g. 50/30/20) and direct bank settlement; online credit card checkout is not required on the marketing site.
 
-#### Pillar 4: Ecosystem Decoupling (STARX FLOW)
-- **Architectural Isolation**: Absolute boundary maintained between StarX Alpha Labs and STARX FLOW (`https://starx-flow.runs-on.dev/`).
+#### Pillar 4: Ecosystem Decoupling ([External Product])
+- **Architectural Isolation**: Absolute boundary maintained between StarX Alpha Labs and [External Product] (`[removed external product URL]`).
 - **Zero Shared Dependencies**: Zero shared databases, zero shared auth/JWT sessions, zero shared admin schemas, zero shared private APIs.
-- **Contextual Referral**: All links to STARX FLOW are public, transparent, and non-sensitive.
-- **Preserved Codebase**: The independent STARX FLOW repository (`C:\Web Apps\starx-flow`) remains completely untouched.
+- **Contextual Referral**: All links to [External Product] are public, transparent, and non-sensitive.
+- **Preserved Codebase**: The independent [External Product] repository (`C:\Web Apps\[External Product]`) remains completely untouched.
 
 #### Pillar 5: Operations & Disaster Recovery
 - **Health Verification**: Live public endpoint `/api/health` reports status, uptime, and version.

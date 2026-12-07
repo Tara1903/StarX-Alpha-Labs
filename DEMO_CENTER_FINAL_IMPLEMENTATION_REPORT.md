@@ -3,7 +3,7 @@
 
 **Project:** STARX ALPHA LABS — Demo Center Complete Replacement  
 **Canonical Domain:** `https://www.starxalphalabs.online`  
-**Decoupled Products:** STARX FLOW (`https://starx-flow.runs-on.dev/` — untouched, separate DB & Auth)  
+**Decoupled Products:** [External Product] (`[removed external product URL]` — untouched, separate DB & Auth)  
 **Implementation Status:** **100% COMPLETE • ALL 160 DEMOS OPERATIONAL • ZERO PLACEHOLDERS**
 
 ---

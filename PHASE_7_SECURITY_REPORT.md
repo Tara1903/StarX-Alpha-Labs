@@ -12,7 +12,7 @@
 ### 1. Executive Summary
 This Phase 7 Security Report documents the comprehensive hardening applied to the StarX Alpha Labs production platform. The audit verified transport-level security, browser execution context policies, authentication boundaries, database Row-Level Security (RLS), secret storage isolation, and ecosystem decoupling.
 
-The platform enforces zero-trust architecture principles, ensuring complete isolation between public marketing assets, customer data, administrative tooling, and independent products (STARX FLOW).
+The platform enforces zero-trust architecture principles, ensuring complete isolation between public marketing assets, customer data, administrative tooling, and independent products ([External Product]).
 
 ---
 
@@ -102,12 +102,12 @@ The platform leverages Supabase for customer and administrative workflows:
 
 ---
 
-### 6. STARX FLOW Ecosystem Decoupling Verification
-The audit confirmed absolute separation between StarX Alpha Labs and STARX FLOW (`https://starx-flow.runs-on.dev/`):
+### 6. [External Product] Ecosystem Decoupling Verification
+The audit confirmed absolute separation between StarX Alpha Labs and [External Product] (`[removed external product URL]`):
 - **Zero Shared Databases**: Labs uses its dedicated Supabase project; FLOW uses its independent infrastructure.
 - **Zero Shared Auth / Sessions**: No SSO, shared JWT secrets, cookies, or localStorage synchronization exist.
 - **Zero Shared Private APIs**: Labs and FLOW communicate solely through public links. Contextual referrals append transparent tracking parameters (`utm_source=starx_labs&ref_feature=...`).
-- **Physical Isolation**: The independent codebase `C:\Web Apps\starx-flow` remains untouched and decoupled.
+- **Physical Isolation**: The independent codebase `C:\Web Apps\[External Product]` remains untouched and decoupled.
 
 ---
 

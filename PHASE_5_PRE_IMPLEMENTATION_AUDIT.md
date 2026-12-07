@@ -13,14 +13,14 @@
 
 A rigorous, full-scope technical and security audit was conducted on the StarX Alpha Labs codebase prior to launching Phase 5 backend engineering.
 
-The pre-implementation inspection evaluated application architecture, Supabase integration boundaries, environment variable hygiene, platform independence from STARX FLOW, route inventories, and production build readiness.
+The pre-implementation inspection evaluated application architecture, Supabase integration boundaries, environment variable hygiene, platform independence from [External Product], route inventories, and production build readiness.
 
 ### Pre-Implementation Audit Scorecard
 
 | Dimension | Finding | Classification | Status |
 |---|---|---|---|
 | **P1 Prerequisite Remediation** | `src/lib/supabase/admin.ts` enforced with `import 'server-only'` | P1 Remediated | **PASS** |
-| **Platform Boundary Isolation** | Absolute decoupling between StarX Alpha Labs and STARX FLOW. Dedicated Supabase config confirmed | P0 Barrier | **PASS** |
+| **Platform Boundary Isolation** | Absolute decoupling between StarX Alpha Labs and [External Product]. Dedicated Supabase config confirmed | P0 Barrier | **PASS** |
 | **Secret Isolation & Hygiene** | No service-role keys or private secrets in client code or Git. Clean `.env.example` created | P0 Barrier | **PASS** |
 | **Database & Auth Architecture** | Schema design covers 11 required tables, granular RLS, and role-based permissions | Architecture | **PASS** |
 | **Public Form Security** | Contact, Quote, Consultation & Newsletter forms ready for server-action integration with Zod | Architecture | **PASS** |
@@ -31,11 +31,11 @@ The pre-implementation inspection evaluated application architecture, Supabase i
 
 ---
 
-## 2. STRICT PLATFORM ISOLATION: STARX ALPHA LABS vs STARX FLOW
+## 2. STRICT PLATFORM ISOLATION: STARX ALPHA LABS vs [External Product]
 
 In accordance with strict corporate product isolation policy:
 
-1. **Independent Supabase Instance:** StarX Alpha Labs operates against its own distinct Supabase project. It shares no project reference, database credentials, API keys, or JWT signing secrets with STARX FLOW.
+1. **Independent Supabase Instance:** StarX Alpha Labs operates against its own distinct Supabase project. It shares no project reference, database credentials, API keys, or JWT signing secrets with [External Product].
 2. **Dedicated Schema:** Labs database tables (`admin_members`, `services`, `divisions`, `industries`, `portfolio_projects`, `blog_posts`, `enquiries`, `quote_requests`, `consultation_requests`, `newsletter_subscribers`, `admin_audit_logs`) are completely isolated. No cross-database joins or shared tables exist.
 3. **Dedicated Authentication:** Administrative and customer identities exist solely within the StarX Alpha Labs Auth tenant.
 4. **Decoupled Cross-Navigation:** Inter-platform navigation is performed strictly via client-side outbound links with public marketing UTM parameters via `src/lib/ecosystem.ts`. No tokens or session identifiers are ever transmitted.

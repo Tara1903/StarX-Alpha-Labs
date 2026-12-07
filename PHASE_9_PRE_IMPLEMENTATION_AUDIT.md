@@ -33,7 +33,7 @@ The existing `/customer` route currently contains an initial prototype client co
 | :--- | :--- | :---: | :--- |
 | **Vercel Production** | `https://starx-alpha-labs.vercel.app/` | **PASS** | Deployed, responsive, zero console errors, 426 routes active. |
 | **Security Headers** | `next.config.ts`, `PHASE_7_SECURITY_REPORT.md` | **PASS** | HSTS, CSP, X-Frame-Options, X-Content-Type-Options active. Private paths (`/admin`, `/customer`) have `noindex, nofollow`. |
-| **STARX FLOW Isolation** | `src/lib/constants.ts`, `StarxFlowSection.tsx` | **PASS** | Decoupled target URL is `https://starx-flow.runs-on.dev/`. Zero shared DB, sessions, or tokens. |
+| **[External Product] Isolation** | `src/lib/constants.ts`, `external-productSection.tsx` | **PASS** | Decoupled target URL is `[removed external product URL]`. Zero shared DB, sessions, or tokens. |
 | **Super Admin Portal** | `/admin`, `src/components/admin/*` | **PASS** | 12 consolidated enterprise modules with real KPI feeds, RBAC, and audit logging live. |
 | **Supabase Database** | `qznrkailsceimepcscmx.supabase.co` | **PASS** | 21 / 21 tables verified active, healthy, and secured by RLS. |
 | **Commercial Pipeline** | `client_projects`, `quotations`, `customer_estimates` | **PASS** | Commercial schemas and W/A/C packages established in database. |
@@ -100,4 +100,4 @@ flowchart TD
 1. **Organization Isolation**: Every client query joins `client_members` matching `auth.uid() = user_id AND status = 'active'` to verify organization ownership.
 2. **Project Visibility**: Clients can only query projects where `client_projects.organization_id = user_organization_id` (or matching client email).
 3. **Internal Data Protection**: Private admin notes, CRM lead scores, and administrative activity logs have ZERO client SELECT policies.
-4. **STARX FLOW Isolation**: No connection to `https://starx-flow.runs-on.dev/`.
+4. **[External Product] Isolation**: No connection to `[removed external product URL]`.

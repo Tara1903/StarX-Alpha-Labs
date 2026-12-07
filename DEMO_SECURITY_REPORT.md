@@ -8,7 +8,7 @@
 The StarX Alpha Labs Demo Center is an interactive demonstration environment showcasing 160 business applications. The system was designed with strict security guarantees:
 
 1. **Zero Exposure of Production Records**: Demo environments operate strictly on synthetic, realistic sample datasets. No production customer, financial, enquiry, or CRM data is accessible.
-2. **Absolute Decoupling from STARX FLOW**: STARX FLOW (`https://starx-flow.runs-on.dev/`) remains a completely separate application with its own database, session tokens, and authentication boundaries.
+2. **Absolute Decoupling from [External Product]**: [External Product] (`[removed external product URL]`) remains a completely separate application with its own database, session tokens, and authentication boundaries.
 3. **Cross-Demo State Isolation**: Every demo's state is strictly isolated via `starx_demo_state_${slug}` in `sessionStorage`. Modifications made in Demo 001 (Ember & Oak) cannot bleed into Demo 002 (Little Loom) or any other demo.
 4. **No Real Financial Transactions**: All simulated checkouts, payment buttons, and tokens are client-side demonstrations. No live payment gateways (Razorpay, Stripe, UPI) are triggered by demo interactions.
 5. **No Secret Leaks**: No Supabase `service_role` keys, Laravel secrets, or private environment variables are included in client bundles.
@@ -36,7 +36,7 @@ The StarX Alpha Labs Demo Center is an interactive demonstration environment sho
 |---|---|---|
 | Production DB Leakage | Inspected network requests during demo interactions | **PASSED** (0 DB calls) |
 | Cross-Demo State Bleed | Mutated Demo 001 state, inspected Demo 002 | **PASSED** (Zero leakage) |
-| STARX FLOW Boundary | Inspected origins, cookies, and tokens | **PASSED** (Completely decoupled) |
+| [External Product] Boundary | Inspected origins, cookies, and tokens | **PASSED** (Completely decoupled) |
 | Environment Secret Exposure | Scanned client JS bundles for private API keys | **PASSED** (Zero private keys found) |
 | Local Storage Poisoning | Inspected storage keys and JSON validation | **PASSED** (Scoped to sessionStorage) |
 

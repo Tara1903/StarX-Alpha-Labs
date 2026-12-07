@@ -54,9 +54,9 @@ The StarX Alpha Labs Customer Portal (`/customer`) handles proprietary corporate
 - `client_members` records are completely independent of `admin_members`.
 - Having a client account grants zero privileges to access `/admin` or `/api/admin/*` endpoints (except the dedicated client-organization creation endpoint accessible only to internal admins).
 
-### 2.5 Ecosystem Isolation (STARX FLOW)
+### 2.5 Ecosystem Isolation ([External Product])
 - **Zero Cross-Product Dependencies**:
-  - StarX Alpha Labs customer portal has no shared databases, shared JWT secrets, or cross-origin sessions with STARX FLOW (`https://starx-flow.runs-on.dev/`).
+  - StarX Alpha Labs customer portal has no shared databases, shared JWT secrets, or cross-origin sessions with [External Product] (`[removed external product URL]`).
   - Compromise of one environment cannot affect or pivot into the other.
 
 ---

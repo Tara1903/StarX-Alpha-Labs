@@ -13,7 +13,7 @@
 2. **True Product Individuality:** Every demo must feature a bespoke visual direction, custom color palette, tailored typography hierarchy, and a dedicated interface layout appropriate to its commercial archetype (e.g. POS terminal, Kiosk, Clinic EHR, Laboratory accessioning, Logistics dispatch, CNC manufacturing console, etc.).
 3. **Zero Monolithic Simulator:** Replace `LiveDemoSimulator.tsx` with a modular, archetype-driven **Demo Engine** (`src/modules/demo-center/`) capable of loading distinct product experiences with isolated browser state, real interactive workflows, and instant reset.
 4. **Authentic Business Workflows:** Every demo must feature at least 3 genuine end-to-end interactive workflows with real-time UI state updates.
-5. **Preservation of Platform Decoupling:** STARX FLOW (`https://starx-flow.runs-on.dev/`) remains completely decoupled.
+5. **Preservation of Platform Decoupling:** [External Product] (`[removed external product URL]`) remains completely decoupled.
 
 ---
 

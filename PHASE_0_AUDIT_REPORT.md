@@ -55,7 +55,7 @@ The codebase currently comprises **45 page routes** and **50 backend API routes*
 - `/book-consultation` — 1-on-1 Architecture Consultation
 - `/privacy`, `/terms`, `/refund`, `/cancellation`, `/cookies` — Commercial & Legal Framework
 - `/agency-partnership` — White-Label & B2B Agency Partnership
-- `/ecosystem` — StarX Company Ecosystem & Decoupled StarX Flow Discovery
+- `/ecosystem` — StarX Company Ecosystem & Decoupled [External Product] Discovery
 
 ### Public Routes to Be Retired / Repositioned
 - `/demos`, `/demos/[category]`, `/demos/[category]/[demo]`, `/demos/[category]/[demo]/live` — **Retire public Demo Center**; replace with **StarX Design Studio** (`/design-studio`).
@@ -86,7 +86,7 @@ The codebase currently comprises **45 page routes** and **50 backend API routes*
 
 ### 2. External Integrations
 - **Google Stitch:** Connected via local MCP server with full permissions. Tested and verified via `list_projects` with existing live project records.
-- **StarX Flow:** Independent AI Business Operating System ([https://flow.starx.io/](https://flow.starx.io/)). Decoupled architecture strictly preserved (zero shared database, zero shared credentials).
+- **[External Product]:** Independent AI Business Operating System ([https://flow.starx.io/](https://flow.starx.io/)). Decoupled architecture strictly preserved (zero shared database, zero shared credentials).
 - **UPI Gateway:** Fully wired with HMAC-SHA256 signature verification in `src/lib/payment-gateway/client.ts`.
 - **Email:** Currently missing external email transport (Resend/Sendgrid) — identified as a high-priority integration.
 
@@ -113,7 +113,7 @@ The codebase currently comprises **45 page routes** and **50 backend API routes*
 - [x] Dedicated transformation branch `feat/portal-transformation` active.
 - [x] Baseline audit report preserved (`STARX_ALPHA_LABS_COMPLETE_AUDIT.md`).
 - [x] Google Stitch MCP capabilities verified and confirmed functional.
-- [x] StarX Flow isolation verified.
+- [x] [External Product] isolation verified.
 - [x] Phase 0 complete and approved to transition into Phase 1.
 
 ---

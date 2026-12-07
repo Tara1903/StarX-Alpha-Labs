@@ -41,7 +41,7 @@ An exhaustive technical audit of the STARX ALPHA LABS Demo Center codebase was c
    - The routing infrastructure, SSG `generateStaticParams`, sitemap generator, and metadata hooks are robust and compile cleanly with Next.js 16 Turbopack.
    - The Super Admin portal integrates with `ALL_DEMOS` via `src/components/admin/modules/DemoCatalogModule.tsx`, allowing administrators to search, filter, export, and toggle demo metadata.
 4. **Preservation Requirements:**
-   - STARX FLOW (`https://starx-flow.runs-on.dev/`) remains completely decoupled and untouched.
+   - [External Product] (`[removed external product URL]`) remains completely decoupled and untouched.
    - Supabase schema, client accounts, invoices, finance, and core marketing pages must be preserved without disruption.
 
 ---

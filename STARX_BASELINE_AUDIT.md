@@ -43,7 +43,7 @@
 
 ### 3. Protected Boundaries & Guardrails
 
-1. **StarX Flow:** Remained an isolated independent project with separate database, authentication, and deployment.
+1. **[External Product]:** Remained an isolated independent project with separate database, authentication, and deployment.
 2. **StarX Forge:** Internal developer tool, inaccessible to public customers.
 3. **Retired Experiences:** Legacy demo marketplace, Video Station, and old W1-W6 packages remain retired from the public journey.
 4. **Zero Pricing Fabrication:** All plans, add-ons, and quotations must be traceable to authoritative catalogue versions.

@@ -8,7 +8,7 @@
 
 ### 1. Scope of Audit
 This security audit verifies that:
-1. **STARX FLOW Isolation**: StarX Alpha Labs operates in complete isolation from the independent STARX FLOW product. No shared Supabase projects, databases, JWT secrets, or tokens exist.
+1. **[External Product] Isolation**: StarX Alpha Labs operates in complete isolation from the independent [External Product] product. No shared Supabase projects, databases, JWT secrets, or tokens exist.
 2. **Row Level Security (RLS)**: Every database table has RLS explicitly enabled with zero bypasses.
 3. **Privileged Separation**: Privileged server operations use server-only guards (`import 'server-only'`) to prevent client-side bundle leakage.
 4. **Authentication & RBAC**: The admin portal enforces server-side role validation (`owner`, `admin`, `editor`) via `@supabase/ssr`.
@@ -73,11 +73,11 @@ This security audit verifies that:
 
 ---
 
-### 5. StarX Flow Isolation Audit
+### 5. [External Product] Isolation Audit
 
-- **Environment Verification**: Checked `.env.example` and codebase for any cross-talk with `starx-flow`.
+- **Environment Verification**: Checked `.env.example` and codebase for any cross-talk with `[External Product]`.
 - **Finding**: Zero cross-talk. StarX Alpha Labs has its own Supabase project variables (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`).
-- **Verification Rule**: The application will refuse to connect if credentials point to StarX Flow.
+- **Verification Rule**: The application will refuse to connect if credentials point to [External Product].
 
 ---
 

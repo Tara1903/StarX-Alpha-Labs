@@ -25,7 +25,7 @@ The Super Admin Portal is structured around a responsive **Left Navigation Sideb
 5. **Commercial Operations**
    - **Commercial & Pricing**: Standard Website (W), App (A), and Combo (C) packages, Calculator estimates review, Quotations Hub, and Client Project milestone advancing.
 6. **Governance & Settings**
-   - **Business Profile**: Indore HQ address, Founder contact, WhatsApp dispatch, corporate email, and STARX FLOW decoupling URL.
+   - **Business Profile**: Indore HQ address, Founder contact, WhatsApp dispatch, corporate email, and [External Product] decoupling URL.
    - **Admin Team**: User privilege management across Owner, Admin, and Editor tiers.
    - **Audit Logs**: Filterable operational activity feed.
    - **Reports**: Analytical reports with one-click JSON export.
@@ -116,7 +116,7 @@ For digital agencies and consulting firms applying to outsource engineering:
    - **Indore HQ**: Vijay Nagar, Indore, Madhya Pradesh 452010, India
    - **Direct Hotline**: `+91 9660937033`
 3. **Decoupled Products**:
-   - The STARX FLOW ecosystem URL is set to `https://starx-flow.runs-on.dev/`.
+   - The [External Product] ecosystem URL is set to `[removed external product URL]`.
    - The portal strictly enforces operational independence (zero shared authentication tokens, zero unified user databases).
 
 ---

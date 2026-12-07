@@ -11,7 +11,7 @@
 ---
 
 ### 1. Executive Summary
-This pre-implementation audit confirms that **Phase 7 launch hardening is complete and active**. All 426 application routes compile and render cleanly with Next.js 16 Turbopack, strict security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options) are enforced, private routes (`/admin`, `/customer`, `/api`) are protected from search engine indexing, and the STARX FLOW product target URL is properly set to `https://starx-flow.runs-on.dev/`.
+This pre-implementation audit confirms that **Phase 7 launch hardening is complete and active**. All 426 application routes compile and render cleanly with Next.js 16 Turbopack, strict security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options) are enforced, private routes (`/admin`, `/customer`, `/api`) are protected from search engine indexing, and the [External Product] product target URL is properly set to `[removed external product URL]`.
 
 No critical blockers (P0) or serious production issues (P1) were found that would prevent implementing Phase 8. The existing administrative infrastructure includes robust server-side role verification (`src/lib/auth/admin.ts`), complete database schemas (`admin_members`, `services`, `divisions`, `industries`, `portfolio_projects`, `blog_posts`, `enquiries`, `quote_requests`, `customer_estimates`, `quotations`, `client_projects`, `admin_audit_logs`), and an initial client portal. 
 

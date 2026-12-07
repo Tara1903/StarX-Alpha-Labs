@@ -57,10 +57,10 @@ git push origin main
 | Commit Hash | Tag / Description | Build Status | Verification |
 | :--- | :--- | :--- | :--- |
 | `HEAD` (Phase 7) | Production readiness, security headers, launch hardening | **SUCCESS** | Verified on Vercel Edge (`bom1`) |
-| `db39f48` | Prominent STARX FLOW AI OS navbar badge & direct link | **SUCCESS** | Clean Turbopack compilation |
+| `db39f48` | Prominent [External Product] AI OS navbar badge & direct link | **SUCCESS** | Clean Turbopack compilation |
 | `79a3d9d` | 3D centerpiece realism, Video Station, Free Personalized Demo, Business Identity single source | **SUCCESS** | Live verified on Vercel |
 | `b21d319` | Phase 6 Ecosystem integration, centralized product registry | **SUCCESS** | Deployed & tested |
-| `221a48a` | STARX FLOW SaaS cockpit section restoration | **SUCCESS** | Verified |
+| `221a48a` | [External Product] SaaS cockpit section restoration | **SUCCESS** | Verified |
 
 ---
 

@@ -13,7 +13,7 @@ A comprehensive pre-implementation audit was conducted on the existing StarX Alp
 2. The root cause of the visual boundary between the hero text and the 3D hardware centerpiece.
 3. Full inventory of existing CRM, Lead Management, Quotation, and Calculator modules to prevent schema duplication.
 4. Business identity accuracy across all metadata, footers, contact pages, and JSON-LD schemas.
-5. Absolute operational and architectural separation between StarX Alpha Labs and independent product STARX FLOW.
+5. Absolute operational and architectural separation between StarX Alpha Labs and independent product [External Product].
 
 ---
 
@@ -26,7 +26,7 @@ A comprehensive pre-implementation audit was conducted on the existing StarX Alp
 | **Demo Catalog** | 160+ Demos across 12 Industries | Preserved 100% in `src/data/demos.ts` with honest status badges (Live Demo, Offline Ready, Under Development, Planned). |
 | **Development Packages** | W1–W6, A1–A5, C1–C5 + Calculator | Preserved 100% in `src/data/developmentPackages.ts` and `/project-calculator`. |
 | **CRM & Quotations** | Single existing stores in `leadStore.ts`, `quotationStore.ts`, `projectStore.ts` | Preserved and extended. No duplicate admin or CRM created. |
-| **STARX FLOW Separation** | Decoupled referral navigation in `src/lib/ecosystem.ts` | Zero shared databases, auth, or sessions. Strict contextual links only. |
+| **[External Product] Separation** | Decoupled referral navigation in `src/lib/ecosystem.ts` | Zero shared databases, auth, or sessions. Strict contextual links only. |
 
 ---
 

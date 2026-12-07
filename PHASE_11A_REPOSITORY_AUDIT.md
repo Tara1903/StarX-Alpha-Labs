@@ -15,7 +15,7 @@ StarX Alpha Labs has undertaken an exhaustive, source-code level architectural a
 - **Original Repository:** `https://github.com/mynkdev-21/upi-gateway`
 - **Release Status:** `v1.1.0-RC` (rolling release candidate on `main` branch)
 - **License Compliance:** MIT License (Copyright © 2026 Mayank Singh). The license grants full rights to use, copy, modify, merge, publish, and integrate, provided the original copyright notice and permission notice are preserved in all copies or substantial portions of the software. StarX Alpha Labs strictly retains full attribution and preserves all original copyright notices.
-- **Architectural Boundary:** The UPI Gateway is audited and adopted as an **independent standalone service** running on Laravel 12 / PHP 8.2+ / MySQL 8.0+. It is **NOT** converted to TypeScript/Next.js, its code is **NOT** merged into the StarX Alpha Labs Vercel deployment, and it does **NOT** share databases with Supabase or StarX Flow. Communication occurs strictly over authenticated REST APIs and HMAC-SHA256 signed webhooks.
+- **Architectural Boundary:** The UPI Gateway is audited and adopted as an **independent standalone service** running on Laravel 12 / PHP 8.2+ / MySQL 8.0+. It is **NOT** converted to TypeScript/Next.js, its code is **NOT** merged into the StarX Alpha Labs Vercel deployment, and it does **NOT** share databases with Supabase or [External Product]. Communication occurs strictly over authenticated REST APIs and HMAC-SHA256 signed webhooks.
 
 ---
 

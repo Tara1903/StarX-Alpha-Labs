@@ -15,7 +15,7 @@
 StarX Alpha Labs has been comprehensively transformed from a generic template/demo showcase into a unified, high-performance technology services and engineering platform. The transformation was completed autonomously in one continuous execution loop across all 20 sequential phases (**Phase 0 through Phase 19**) according to the approved master specification.
 
 All protected product boundaries were strictly maintained:
-1. **StarX Flow:** Preserved as an independent AI Business Operating System with external cross-linking and zero database/auth coupling.
+1. **[External Product]:** Preserved as an independent AI Business Operating System with external cross-linking and zero database/auth coupling.
 2. **StarX Forge:** Maintained as internal tooling isolated under administrative control.
 3. **Legacy Demo Center & Video Station:** Retired from public navigation, with canonical routes directing users into the 6 Divisions, 12 Industries, and the new 8-Step Personalized AI Design Studio.
 4. **Commercial Integrity:** Enforced deterministic pricing without arbitrary budget sliders; all customer selections map to canonical fixed-scope multi-tier plans with INR and USD transparency.

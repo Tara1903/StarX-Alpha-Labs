@@ -4,7 +4,7 @@
 **Source Identity:** STARX LABS / StarX Labs / starx-labs  
 **Target Identity:** StarX Alpha Labs / StarX Alpha (short reference)  
 **Brand Category:** Technology and Software Engineering Company  
-**Ecosystem Policy:** Strict preservation of independent STARX FLOW product identity  
+**Ecosystem Policy:** Strict preservation of independent [External Product] product identity  
 
 ---
 
@@ -17,7 +17,7 @@ An exhaustive automated and structural repository scan was conducted across all 
 - **Affected Marketing Components:** 6 components in `src/components/marketing/`.
 - **Affected Data Modules:** 4 modules in `src/data/`.
 - **Affected Core Library Configurations:** 2 files (`src/lib/constants.ts`, `src/lib/ecosystem.ts`).
-- **Independent Ecosystem Boundary:** `STARX FLOW` strictly audited and preserved as an independent product entity.
+- **Independent Ecosystem Boundary:** `[External Product]` strictly audited and preserved as an independent product entity.
 
 ---
 
@@ -45,7 +45,7 @@ An exhaustive automated and structural repository scan was conducted across all 
 | `src/components/marketing/Footer.tsx` | Line 169 | `© {currentYear} {SITE_CONFIG.name}` | Fully reflects `StarX Alpha Labs` |
 | `src/components/marketing/HeroSection.tsx` | Line 88 | `starx-labs://production-telemetry` | `starx-alpha-labs://production-telemetry` |
 | `src/components/marketing/CompanyIntro.tsx` | Line 62 | `STARX LABS is a specialized digital engineering...` | Full baseline positioning for StarX Alpha Labs |
-| `src/components/marketing/EcosystemSection.tsx` | Line 56–58 | `While STARX LABS engineers bespoke software... our sister product STARX FLOW...` | `While StarX Alpha Labs engineers bespoke software... the independently operated product STARX FLOW...` |
+| `src/components/marketing/EcosystemSection.tsx` | Line 56–58 | `While STARX LABS engineers bespoke software... our sister product [External Product]...` | `While StarX Alpha Labs engineers bespoke software... the independently operated product [External Product]...` |
 | `src/app/design-system/page.tsx` | Line 55, 186, 396 | `STARX LABS`, `StarX Labs AI` | `STARX ALPHA LABS`, `StarX Alpha AI` |
 
 ### 2.3 Public Routes & Page Metadata

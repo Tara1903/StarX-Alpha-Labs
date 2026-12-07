@@ -16,7 +16,7 @@
 - [Section D — Product & Service Catalogue](#section-d--product--service-catalogue)
 - [Section E — Pricing & Commercial Audit](#section-e--pricing--commercial-audit)
 - [Section F — Demo Center Audit & Catalogue Verification](#section-f--demo-center-audit--catalogue-verification)
-- [Section G — StarX Flow Audit & Ecosystem Decoupling](#section-g--starx-flow-audit--ecosystem-decoupling)
+- [Section G — [External Product] Audit & Ecosystem Decoupling](#section-g--[External Product]-audit--ecosystem-decoupling)
 - [Section H — Customer, Admin & Business Systems](#section-h--customer-admin--business-systems)
 - [Section I — Backend, Database & Integration Audit](#section-i--backend-database--integration-audit)
 - [Section J — UI/UX, Design & Mobile Responsiveness Audit](#section-j--uiux-design--mobile-responsiveness-audit)
@@ -80,7 +80,7 @@ A complete crawl of `src/app` reveals **45 distinct page routes** and **50 backe
 
 | # | Route Path | Title / Metadata | Main Purpose | Implementation Status | Functional Dependencies |
 |---|---|---|---|---|---|
-| 1 | `/` | Home — Build Smarter. Lead Tomorrow. | Flagship Homepage | **Fully Functional** | 3D Canvas, Motion, StarxFlowSection, VideoModal |
+| 1 | `/` | Home — Build Smarter. Lead Tomorrow. | Flagship Homepage | **Fully Functional** | 3D Canvas, Motion, external-productSection, VideoModal |
 | 2 | `/about` | About Us — Engineering Philosophy & Mission | Company Mission, Founder, Values | **Fully Functional** | Marketing UI, Credibility statistics |
 | 3 | `/admin` | Super Admin Portal | Operational Management Console | **Partially Functional** | LocalStorage CRM/Projects, Supabase Finance |
 | 4 | `/admin/forge` | StarX Forge — Software Factory | Demo Suite Generator & QA Console | **Partially Functional** | Local-store / PostgreSQL toggle, dynamic dispatcher |
@@ -108,7 +108,7 @@ A complete crawl of `src/app` reveals **45 distinct page routes** and **50 backe
 | 26 | `/divisions/starx-ai-solutions` | StarX AI Solutions Division | AI & Intelligent Systems Services | **Fully Functional** | AI Capabilities, RAG pipelines, deliverables |
 | 27 | `/divisions/starx-digital` | StarX Digital Division | Web & E-Commerce Services | **Fully Functional** | Digital storefronts, Next.js architecture |
 | 28 | `/divisions/starx-systems` | StarX Systems Division | Custom Software & Enterprise ERP | **Fully Functional** | Scalable web apps, portals, API architecture |
-| 29 | `/ecosystem` | STARX Ecosystem & Independent Products | Company Ecosystem & Decoupled Products | **Fully Functional** | StarX Alpha Labs vs. STARX FLOW relationship |
+| 29 | `/ecosystem` | STARX Ecosystem & Independent Products | Company Ecosystem & Decoupled Products | **Fully Functional** | StarX Alpha Labs vs. [External Product] relationship |
 | 30 | `/get-quote` | Request Technical Quotation | Detailed RFP / Quotation Form | **Fully Functional** | Multi-field RFQ form, `/api/quote` |
 | 31 | `/industries` | Industries Served | Domain Specialization (7 Sectors) | **Fully Functional** | `industries.ts` (7 industries) |
 | 32 | `/industries/[slug]` | `[Industry]` Digital Engineering | Detailed Industry Architecture Deep-Dive | **Fully Functional** | Solution breakdowns, challenges, case studies |
@@ -323,20 +323,20 @@ This view presents an honest, transparent notice: *"Customer-Facing Product • 
 
 ---
 
-## SECTION G — STARX FLOW AUDIT & ECOSYSTEM DECOUPLING
+## SECTION G — [External Product] AUDIT & ECOSYSTEM DECOUPLING
 
 ### 1. Product Positioning & Value Proposition
-**STARX FLOW** is positioned as an independent, flagship **AI Business Operating System & Autonomous Operations Platform**. 
-While StarX Alpha Labs provides bespoke engineering and custom software services, STARX FLOW is positioned as a pre-built commercial software platform for businesses needing immediate, hands-free automation (appointment scheduling, WhatsApp lead management, automated invoice reminders, and customer review collection).
+**[External Product]** is positioned as an independent, flagship **AI Business Operating System & Autonomous Operations Platform**. 
+While StarX Alpha Labs provides bespoke engineering and custom software services, [External Product] is positioned as a pre-built commercial software platform for businesses needing immediate, hands-free automation (appointment scheduling, WhatsApp lead management, automated invoice reminders, and customer review collection).
 
 ### 2. Relationship with StarX Alpha Labs
 - **Strict Technological Isolation:**
-  - **Zero Shared Database:** StarX Alpha Labs uses a dedicated Supabase instance. STARX FLOW utilizes completely separate database infrastructure.
+  - **Zero Shared Database:** StarX Alpha Labs uses a dedicated Supabase instance. [External Product] utilizes completely separate database infrastructure.
   - **Zero Shared Authentication:** No user credentials, customer sessions, auth tokens, or JWT signing secrets are shared across the two systems.
-  - **Decoupled Deployment:** StarX Alpha Labs runs on `https://www.starxalphalabs.online/`. STARX FLOW is deployed independently on `https://starx-flow.runs-on.dev/` (with DNS alias `https://flow.starx.io/`).
+  - **Decoupled Deployment:** StarX Alpha Labs runs on `https://www.starxalphalabs.online/`. [External Product] is deployed independently on `[removed external product URL]` (with DNS alias `https://flow.starx.io/`).
 - **Contextual Discovery & In-App Showcase:**
-  - On the StarX Alpha Labs homepage, Section 6 (`StarxFlowSection.tsx`) features a simulated interactive cockpit demonstration of STARX FLOW (displaying a simulated WhatsApp CRM chat, automated invoice follow-up flow, and platform pulse).
-  - Outbound links use the helper `getStarxFlowDestinationUrl` in `src/lib/ecosystem.ts`, appending non-sensitive marketing attribution parameters (`utm_source=starx_alpha_labs&utm_campaign=homepage_flagship_product`).
+  - On the StarX Alpha Labs homepage, Section 6 (`external-productSection.tsx`) features a simulated interactive cockpit demonstration of [External Product] (displaying a simulated WhatsApp CRM chat, automated invoice follow-up flow, and platform pulse).
+  - Outbound links use the helper `getexternal-productDestinationUrl` in `src/lib/ecosystem.ts`, appending non-sensitive marketing attribution parameters (`utm_source=starx_alpha_labs&utm_campaign=homepage_flagship_product`).
 
 ---
 
@@ -478,7 +478,7 @@ StarX Web     StarX Apps     StarX Business   StarX SaaS     StarX AI
                      StarX Custom
                           │
                           ▼
-            StarX Flow (Flagship Standalone)
+            [External Product] (Flagship Standalone)
 ```
 
 ### 1. Division 1: StarX Web (Websites & Web Applications)
@@ -503,7 +503,7 @@ Specific evaluation against requested operational modules:
 - **Booking & Service Management:** Built in Category 01 (`VelvetHostReservationsApp.tsx`, `BanquetFlowCateringApp.tsx`).
 - **Industry-Specific Software:** 240 blueprints across 12 sectors.
 - **AI Business Intelligence:** Conceptual descriptions only.
-- **AI Agents & Automation:** Handled externally by STARX FLOW.
+- **AI Agents & Automation:** Handled externally by [External Product].
 
 ### 4. Division 4: StarX SaaS (Subscription-Based Software Products)
 - **What Already Exists:** Conceptual marketing descriptions in `/divisions/starx-systems`.
@@ -517,7 +517,7 @@ Specific evaluation against requested operational modules:
 - **What Already Exists:** `/agency-partnership` page, `/get-quote` RFQ flow, and custom contract engineering positioning.
 - **Reusability:** Existing high-ticket custom enterprise development offerings should be consolidated under this division.
 
-### 7. Flagship Standalone: StarX Flow
+### 7. Flagship Standalone: [External Product]
 - **Status:** **Operational & Decoupled.**
 - Must remain an independent SaaS platform on its own domain with separate authentication and billing, discovered via the StarX Alpha Labs ecosystem hub.
 
@@ -580,7 +580,7 @@ Recommendations categorized by action type for future implementation phases:
 - **Visual Design Identity:** The "Cosmic Midnight Navy & Cyan Laser" theme, 3D tilt cards, and glassmorphic UI.
 - **Interactive Project Calculator:** The 7-step estimation wizard, PDF printing engine, and GST calculation.
 - **Category 01 Hospitality Suite:** The 20 interactive restaurant/hospitality applications represent an elite product asset.
-- **StarX Flow Decoupled Architecture:** Keeping StarX Flow as an independent SaaS product on its own domain.
+- **[External Product] Decoupled Architecture:** Keeping [External Product] as an independent SaaS product on its own domain.
 
 ### 2. Improve (Enhance Existing Capabilities)
 - **Replace Video Station Placeholders:** Record real 60-second Loom/YouTube walkthroughs of the 23 interactive demos and update `videos.ts`.

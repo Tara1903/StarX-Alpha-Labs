@@ -12,7 +12,7 @@
 - **Public Web Portal:** Next.js 16.4.6 App Router, React 19, TypeScript, Tailwind CSS v4, Motion.
 - **Design Studio Engine:** Google Stitch MCP protocol using `gemini-3.8-flash` via Direct Stdio or HTTP Bridge.
 - **Database & Storage:** Supabase PostgreSQL with Row Level Security and private `design-studio-artifacts` storage bucket.
-- **StarX Flow AI OS:** Hosted independently with secure cross-origin referral parameter passing.
+- **[External Product] AI OS:** Hosted independently with secure cross-origin referral parameter passing.
 - **StarX Forge:** Internal automated generation engine accessible strictly via authenticated Admin Console (`/admin/forge`).
 
 ---

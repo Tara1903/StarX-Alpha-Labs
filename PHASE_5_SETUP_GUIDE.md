@@ -7,7 +7,7 @@
 
 ### 1. Environment Configuration
 
-Create or update `.env.local` using the template below. Ensure these variables point to your **dedicated StarX Alpha Labs Supabase project** (never STARX FLOW).
+Create or update `.env.local` using the template below. Ensure these variables point to your **dedicated StarX Alpha Labs Supabase project** (never [External Product]).
 
 ```env
 # Application Host URL

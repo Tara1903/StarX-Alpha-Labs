@@ -113,11 +113,11 @@ All customer API routes are located in `src/app/api/customer/`:
 
 ---
 
-## 6. INDEPENDENT PRODUCT SEPARATION (STARX FLOW)
+## 6. INDEPENDENT PRODUCT SEPARATION ([External Product])
 
 As mandated by StarX Alpha Labs core architectural rules:
-- **STARX FLOW** remains fully decoupled at `https://starx-flow.runs-on.dev/`.
-- No customer portal credentials, databases, sessions, or tokens are shared with STARX FLOW.
+- **[External Product]** remains fully decoupled at `[removed external product URL]`.
+- No customer portal credentials, databases, sessions, or tokens are shared with [External Product].
 - StarX Alpha Labs Customer Portal manages bespoke engineering client projects exclusively.
 
 ---

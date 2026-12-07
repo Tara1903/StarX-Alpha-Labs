@@ -69,7 +69,7 @@
     - `CapabilitiesSection.tsx` (Full-lifecycle matrix: frontend, backend, databases, APIs, e-commerce, custom AI, DevOps)
     - `EngineeringSection.tsx` (4-stage SDLC methodology)
     - `CredibilitySection.tsx` (Factual engineering guarantees; zero fabricated metrics or testimonials)
-    - `EcosystemSection.tsx` (STARX FLOW sister product introduction with external configurable link)
+    - `EcosystemSection.tsx` ([External Product] sister product introduction with external configurable link)
     - `FinalCTA.tsx` (Project consultation intake form with immediate feedback)
     - `Footer.tsx` (Corporate footer, legal links, divisions, ecosystem)
   - [x] `src/app/page.tsx` integrated as clean composition of independent sections.
@@ -176,7 +176,7 @@
 
 ### Phase 6: STARX Ecosystem
 - **Status**: **PENDING**
-- **Target Scope**: Contextual links to STARX FLOW, referral parameterization, strict separation of automation vs development services.
+- **Target Scope**: Contextual links to [External Product], referral parameterization, strict separation of automation vs development services.
 
 ---
 

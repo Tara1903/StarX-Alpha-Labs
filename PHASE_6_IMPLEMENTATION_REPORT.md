@@ -9,7 +9,7 @@
 ---
 
 ### 1. Executive Summary
-Phase 6 establishes a clean, decoupled navigation relationship between **StarX Alpha Labs** (Technology & Software Engineering Company) and its independent commercial products—principally **STARX FLOW** (Autonomous AI Business Operating System)—without introducing shared databases, authentication, credentials, or operational dependencies.
+Phase 6 establishes a clean, decoupled navigation relationship between **StarX Alpha Labs** (Technology & Software Engineering Company) and its independent commercial products—principally **[External Product]** (Autonomous AI Business Operating System)—without introducing shared databases, authentication, credentials, or operational dependencies.
 
 All requirements have been met, verified, type-checked, linted, and compiled into a production Next.js 16 build with Turbopack.
 
@@ -18,7 +18,7 @@ All requirements have been met, verified, type-checked, linted, and compiled int
 ### 2. Existing Ecosystem Architecture
 The StarX ecosystem is structured on strict architectural boundaries:
 - **StarX Alpha Labs**: Primary enterprise website, custom software engineering divisions, bespoke WebGL 3D environments, 160+ interactive demos, self-service project calculator, and dedicated Supabase customer/admin portals.
-- **STARX FLOW**: An independent commercial SaaS platform providing an out-of-the-box AI operating system (24/7 AI receptionist, WhatsApp automation, lead management CRM, and operational workflows) hosted autonomously at `https://flow.starx.io`.
+- **[External Product]**: An independent commercial SaaS platform providing an out-of-the-box AI operating system (24/7 AI receptionist, WhatsApp automation, lead management CRM, and operational workflows) hosted autonomously at `https://flow.starx.io`.
 - **Relationship**: Decoupled discovery and contextual navigation only. Zero shared backend dependencies.
 
 ---
@@ -37,25 +37,25 @@ A typed, centralized product registry was established in [`src/data/ecosystem.ts
   - Preserved responsive desktop layout and existing dropdown labels (`Solutions ▾`, `Industries ▾`, `Company ▾`).
 - **Mobile Navigation Drawer**:
   - Added `/ecosystem` to the mobile navigation menu.
-  - Added a direct external action button: `STARX FLOW (AI OS) ↗` linking to `https://flow.starx.io` with `target="_blank" rel="noopener noreferrer"`.
+  - Added a direct external action button: `[External Product] (AI OS) ↗` linking to `https://flow.starx.io` with `target="_blank" rel="noopener noreferrer"`.
 
 ---
 
-### 5. STARX FLOW Product Integration
+### 5. [External Product] Product Integration
 - **Main Homepage**:
-  - Re-introduced and verified [`StarxFlowSection.tsx`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/components/marketing/StarxFlowSection.tsx) between the core solutions/reasons section and the final conversion CTA.
+  - Re-introduced and verified [`external-productSection.tsx`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/components/marketing/external-productSection.tsx) between the core solutions/reasons section and the final conversion CTA.
   - Interactive SaaS cockpit mockup featuring live WhatsApp interaction simulation, 24/7 AI receptionist status, speed metrics, and automated CRM deal updates.
 - **Dedicated Ecosystem Directory**:
-  - Implemented [`src/app/ecosystem/page.tsx`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/app/ecosystem/page.tsx) featuring a complete breakdown of StarX Alpha Labs bespoke engineering vs. STARX FLOW commercial capabilities, verified feature cards, and architecture isolation policies.
+  - Implemented [`src/app/ecosystem/page.tsx`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/app/ecosystem/page.tsx) featuring a complete breakdown of StarX Alpha Labs bespoke engineering vs. [External Product] commercial capabilities, verified feature cards, and architecture isolation policies.
 
 ---
 
 ### 6. Contextual Referral Implementation
 Non-intrusive contextual referrals allow prospective clients to find the right solution:
 1. **AI Solutions Division** ([`src/app/divisions/starx-ai-solutions/page.tsx`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/app/divisions/starx-ai-solutions/page.tsx)):
-   - Contextual card: *"Need an Out-of-the-Box AI Receptionist? Meet STARX FLOW."* Directs visitors who do not require bespoke model engineering to the ready-to-deploy platform with `ref_feature=ai_receptionist`.
+   - Contextual card: *"Need an Out-of-the-Box AI Receptionist? Meet [External Product]."* Directs visitors who do not require bespoke model engineering to the ready-to-deploy platform with `ref_feature=ai_receptionist`.
 2. **Development Services Directory** ([`src/app/development-services/page.tsx`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/app/development-services/page.tsx)):
-   - Contextual banner directing visitors to STARX FLOW if they require instant AI business automation rather than custom code.
+   - Contextual banner directing visitors to [External Product] if they require instant AI business automation rather than custom code.
 3. **Reciprocal Attribution**:
    - Built helper [`getStarxLabsReciprocalUrl`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/lib/ecosystem.ts) for the FLOW platform to reference StarX Alpha Labs when users request custom engineering.
 
@@ -65,9 +65,9 @@ Non-intrusive contextual referrals allow prospective clients to find the right s
 Updated [`src/components/marketing/Footer.tsx`](file:///C:/Web%20Apps/StarX%20Alpha%20Labs/src/components/marketing/Footer.tsx):
 - Restructured column 4 to **Solutions & Ecosystem**, including:
   - Link to `/ecosystem` (*STARX Ecosystem* with sparkle icon).
-  - External link to `STARX FLOW (AI OS)` with `ArrowUpRight` icon and `rel="noopener noreferrer"`.
+  - External link to `[External Product] (AI OS)` with `ArrowUpRight` icon and `rel="noopener noreferrer"`.
 - Bottom bar disclosure explicitly enshrining:
-  *"Ecosystem Policy: STARX FLOW is an independent product operated on decoupled cloud infrastructure."*
+  *"Ecosystem Policy: [External Product] is an independent product operated on decoupled cloud infrastructure."*
 
 ---
 
@@ -124,5 +124,5 @@ Updated [`src/components/marketing/Footer.tsx`](file:///C:/Web%20Apps/StarX%20Al
 ---
 
 ### 14. Remaining External Actions
-- **Reciprocal Link on STARX FLOW Website**: If access to the independent STARX FLOW codebase is granted in the future, add the reciprocal footer link: *"Custom Software Engineering by StarX Alpha Labs"* pointing to `https://starxlabs.io/?utm_source=starx_flow&utm_medium=reciprocal_ecosystem`.
+- **Reciprocal Link on [External Product] Website**: If access to the independent [External Product] codebase is granted in the future, add the reciprocal footer link: *"Custom Software Engineering by StarX Alpha Labs"* pointing to `https://starxlabs.io/?utm_source=[External Product]&utm_medium=reciprocal_ecosystem`.
 - No internal actions remain on the StarX Alpha Labs codebase.

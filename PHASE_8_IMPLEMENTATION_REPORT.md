@@ -19,7 +19,7 @@ Rather than maintaining fragmented tools or isolated static pages, the Super Adm
 **Non-Negotiable Architecture Constraints Enforced:**
 1. **Zero Database Overwrites**: Preserved all existing Supabase tables (`admin_members`, `enquiries`, `demo_requests`, `agency_applications`, `customer_estimates`, `quotations`, `client_projects`, `admin_audit_logs`, `services`, `divisions`, `industries`, `portfolio_projects`, `blog_posts`).
 2. **Strict RBAC & Security Isolation**: Integrated with server-side `requireAdmin` enforcement across Owner, Admin, and Editor roles.
-3. **Decoupled Architecture**: Fully preserved the independence of external products like STARX FLOW (`https://starx-flow.runs-on.dev/`) without shared databases, sessions, or private tokens.
+3. **Decoupled Architecture**: Fully preserved the independence of external products like [External Product] (`[removed external product URL]`) without shared databases, sessions, or private tokens.
 4. **Data Authenticity**: All metrics, conversion rates, and revenue tallies are dynamically computed from active pipeline stores and database queries. Zero fabricated analytics.
 
 ---
@@ -30,7 +30,7 @@ The Super Admin Portal architecture consists of a persistent Shell (`AdminSideba
 
 | Module | Identifier | Scope & Capabilities | Data Source / APIs |
 | :--- | :--- | :--- | :--- |
-| **Executive Dashboard** | `dashboard` | High-level business overview: live pipeline value, active client projects, conversion rates, urgent follow-up queue, lead origin breakdown, and STARX FLOW decoupling health monitor. | Real-time aggregate computed from `leadStore`, `projectStore`, `constants`. |
+| **Executive Dashboard** | `dashboard` | High-level business overview: live pipeline value, active client projects, conversion rates, urgent follow-up queue, lead origin breakdown, and [External Product] decoupling health monitor. | Real-time aggregate computed from `leadStore`, `projectStore`, `constants`. |
 | **Unified CRM & Inquiries** | `crm` | Central inbox consolidating Contact Inquiries, Demo Requests (`DEMO-XXXXX`), Quote Requests, Calculator Estimates, and Agency Applications. Status transitions (New, Contacted, Qualified, Proposal Sent, Won, Lost), internal notes, follow-up scheduling, direct WhatsApp click-to-chat, duplicate detection, and CSV export. | `src/lib/leadStore.ts`, `/api/admin/inquiries` |
 | **Personalized Demo Funnel** | `personalized-demos` | Dedicated management for high-intent personalized demo leads with verified reference codes, budget expectations, company size, timeline, and automated WhatsApp intro generation. | `src/lib/leadStore.ts` (filtered on type `demo_request`) |
 | **Agency Partnerships** | `agency` | Pipeline for white-label agency partners submitting `AGY-XXXXX` applications: partnership tier, monthly client volume, capabilities requested, and approval workflow. | `src/lib/leadStore.ts` (filtered on type `agency_partner`) |
@@ -86,4 +86,4 @@ src/
    - `X-Robots-Tag: noindex, nofollow` applied across `/admin/*`.
    - Content Security Policy (CSP) headers enforced in `next.config.ts`.
    - Strict session validation protects privileged operational actions.
-   - Decoupled STARX FLOW routing isolated to `https://starx-flow.runs-on.dev/`.
+   - Decoupled [External Product] routing isolated to `[removed external product URL]`.

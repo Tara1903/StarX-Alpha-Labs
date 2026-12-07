@@ -14,7 +14,7 @@
 - [x] Web App Manifest (`/manifest.webmanifest`) generated with `StarX Alpha Labs`.
 - [x] `package.json` and `package-lock.json` updated to `starx-alpha-labs`.
 - [x] Legal pages updated distinguishing brand identity from registered entity status.
-- [x] Independent `STARX FLOW` product boundary strictly verified and protected.
+- [x] Independent `[External Product]` product boundary strictly verified and protected.
 - [x] TypeScript compiler (`0 errors`), ESLint (`0 warnings`), and Next.js build (`50/50 routes`) passing.
 
 ---

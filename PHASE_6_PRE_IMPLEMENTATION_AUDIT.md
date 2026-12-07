@@ -16,7 +16,7 @@ Before implementing Phase 6 (STARX Ecosystem Integration & Navigation), a strict
 - Database access control and RLS policies
 - Server-side role authorization (`owner`, `admin`, `editor`)
 - Honeypot and input validation defenses
-- Complete infrastructure and credentials isolation between StarX Alpha Labs and STARX FLOW
+- Complete infrastructure and credentials isolation between StarX Alpha Labs and [External Product]
 
 **Verdict**: Zero P0/P1 security or architectural vulnerabilities exist. Phase 5 is 100% complete and verified. The platform is ready for Phase 6 ecosystem integration.
 
@@ -31,14 +31,14 @@ Before implementing Phase 6 (STARX Ecosystem Integration & Navigation), a strict
 | **Auth & Role Separation** | Server-side RBAC validation | Server client reads cookies asynchronously via `@supabase/ssr` in `src/lib/supabase/server.ts` and validates roles in server actions. | **PASS** |
 | **Public Intake Protection** | Anti-abuse and schema validation | Zod schemas enforce string length limits; honeypot bot trap (`website_hp`) silently drops automated spam. | **PASS** |
 | **Server-Only Guards** | Prevent service-role key leaks | Privileged Supabase admin client strictly imports `'server-only'` (`src/lib/supabase/admin.ts`). | **PASS** |
-| **STARX FLOW Isolation** | No shared backend dependencies | Zero shared database, auth, sessions, storage, or private APIs with STARX FLOW. Strict independence enshrined in `ARCHITECTURE.md`. | **PASS** |
+| **[External Product] Isolation** | No shared backend dependencies | Zero shared database, auth, sessions, storage, or private APIs with [External Product]. Strict independence enshrined in `ARCHITECTURE.md`. | **PASS** |
 
 ---
 
 ### 3. Current Git & Application State
 - **Current Branch**: `main`
 - **Recent Commits**:
-  - `221a48a`: `feat(homepage): restore flagship STARX FLOW product showcase section with interactive SaaS cockpit and verified capabilities`
+  - `221a48a`: `feat(homepage): restore flagship [External Product] product showcase section with interactive SaaS cockpit and verified capabilities`
   - `53d56f9`: `fix(hero): unify text and 3D into seamless continuous digital environment with expansive globe and fix navbar top clearance`
 - **Production Status**: Deployed and active on Vercel at `https://starx-alpha-labs.vercel.app` (HTTP 200 OK).
 - **TypeScript Status**: `tsc --noEmit` exits with code 0.
@@ -48,10 +48,10 @@ Before implementing Phase 6 (STARX Ecosystem Integration & Navigation), a strict
 
 ### 4. Phase 6 Scope Boundaries & Non-Negotiable Separation Rules
 As defined in the project architecture:
-1. **Public Navigation Only**: Integration between StarX Alpha Labs and STARX FLOW occurs purely through public navigational hyperlinks and contextual referrals.
+1. **Public Navigation Only**: Integration between StarX Alpha Labs and [External Product] occurs purely through public navigational hyperlinks and contextual referrals.
 2. **Zero Shared Auth or Credentials**: Never pass auth tokens, cookies, customer PII, internal database keys, or admin credentials across links.
 3. **Non-Sensitive Attribution Only**: Referral tracking is strictly confined to non-sensitive query parameters (`utm_source=starx_alpha_labs&utm_medium=ecosystem_referral`) via `src/lib/ecosystem.ts`. All destinations must remain functional if referral parameters are removed.
-4. **No Direct Modification of STARX FLOW**: The independent STARX FLOW repository, database, and deployments remain unmodified.
+4. **No Direct Modification of [External Product]**: The independent [External Product] repository, database, and deployments remain unmodified.
 
 ---
 

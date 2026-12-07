@@ -18,7 +18,7 @@ The audit evaluated five core pillars:
 1. **Infrastructure & Hosting Architecture**: Vercel Serverless Edge Network, asset distribution, build pipeline.
 2. **Visual Hierarchy & 3D WebGL Integration**: Seamless continuous hero environment, authentic 3D hardware composition, responsive viewports.
 3. **Application Routing & Content Completeness**: 160+ interactive demos, 12 industry categories, video station, personalized demo generator, agency partnership, project calculator.
-4. **Security, Headers & Secret Hygiene**: Content Security Policy (CSP), HTTP Strict Transport Security (HSTS), X-Frame-Options, zero shared infrastructure with STARX FLOW, private route indexing protection.
+4. **Security, Headers & Secret Hygiene**: Content Security Policy (CSP), HTTP Strict Transport Security (HSTS), X-Frame-Options, zero shared infrastructure with [External Product], private route indexing protection.
 5. **Business Identity & Commercial Truth**: Unified constants, authentic headquarters, verified telephone/WhatsApp, zero fake email addresses.
 
 ---
@@ -32,7 +32,7 @@ The audit evaluated five core pillars:
 | **AUD-03** | Visual Design | Device Pointer Indicators | P2 (Low) | **RESOLVED** | Angled neon arrows point down-right to laptop screen and down-left to phone screen, matching reference mockup composition. |
 | **AUD-04** | Security | HTTP Security Headers | P0 (Critical) | **RESOLVED** | Configured `next.config.ts` with HSTS (`max-age=63072000; includeSubDomains; preload`), CSP with strict script/style/frame/connect-src, X-Frame-Options (`SAMEORIGIN`), X-Content-Type-Options (`nosniff`), Referrer-Policy (`strict-origin-when-cross-origin`), and disabled `X-Powered-By`. |
 | **AUD-05** | SEO & Privacy | Private Route Masking | P1 (Medium) | **RESOLVED** | Configured `robots.ts` to disallow `/admin/`, `/customer/`, and `/api/`. Created `layout.tsx` for `/admin` and `/customer` enforcing `robots: { index: false, follow: false, nocache: true }`. Excluded private routes from `sitemap.ts`. |
-| **AUD-06** | Product Arch | STARX FLOW Isolation | P0 (Critical) | **PASS** | Audited all data layers. Confirmed zero shared database instances, zero shared auth/JWT sessions, zero shared admin schemas. Contextual referrals use non-sensitive query parameters. |
+| **AUD-06** | Product Arch | [External Product] Isolation | P0 (Critical) | **PASS** | Audited all data layers. Confirmed zero shared database instances, zero shared auth/JWT sessions, zero shared admin schemas. Contextual referrals use non-sensitive query parameters. |
 | **AUD-07** | Business Data | Identity Single Source of Truth | P1 (Medium) | **RESOLVED** | Centralized all business credentials in `src/lib/constants.ts`: Founder Hari Singh, Indore MP headquarters, phone/WhatsApp `+91 9660937033`. Omitted fake placeholder email from all public UI. |
 | **AUD-08** | Conversion | Lead Capture Funnels | P1 (Medium) | **PASS** | Validated Free Personalized Demo generator (`/api/demo-request`), Agency Partnership portal (`/api/agency-enquiry`), and Project Calculator. All feature honeypot spam protection, Zod validation, and Supabase persistence with graceful fallback. |
 | **AUD-09** | Video System | Video Station Showcase | P2 (Low) | **PASS** | Implemented `/video-station` and 13 dynamic `/video-station/[slug]` routes covering 12 industry categories with responsive 16:9 player, tech breakdown, and WhatsApp consultation CTA. |

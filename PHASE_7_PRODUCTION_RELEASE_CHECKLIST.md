@@ -44,8 +44,8 @@
 
 | # | Item Description | Verification Method | Status | Notes |
 | :---: | :--- | :--- | :---: | :--- |
-| 3.1 | Top Desktop Navigation | Inspect `Navbar.tsx` | **PASS** | Solutions, Demos 160+, STARX FLOW (AI OS), Video Station, Pricing, Industries, Ecosystem, Portal. |
-| 3.2 | Prominent STARX FLOW Link | Click navbar link | **PASS** | Navigates directly to `#flow` flagship product section. |
+| 3.1 | Top Desktop Navigation | Inspect `Navbar.tsx` | **PASS** | Solutions, Demos 160+, [External Product] (AI OS), Video Station, Pricing, Industries, Ecosystem, Portal. |
+| 3.2 | Prominent [External Product] Link | Click navbar link | **PASS** | Navigates directly to `#flow` flagship product section. |
 | 3.3 | Video Station Navigation | Click Video Station link | **PASS** | Routes to `/video-station` with "Live" badge. |
 | 3.4 | Free Quote Action Button | Click "Get Free Quote ↗" | **PASS** | Opens quote modal / calculator. |
 | 3.5 | Mobile Drawer Navigation | Inspect mobile menu | **PASS** | All routes accessible with clean touch targets. |
@@ -86,7 +86,7 @@
 
 ---
 
-### Section 6: Ecosystem Decoupling (STARX FLOW)
+### Section 6: Ecosystem Decoupling ([External Product])
 
 | # | Item Description | Verification Method | Status | Notes |
 | :---: | :--- | :--- | :---: | :--- |
@@ -94,7 +94,7 @@
 | 6.2 | Zero Shared Auth / Sessions | Inspect token / session storage | **PASS** | Independent JWTs, cookies, and local storage. |
 | 6.3 | Zero Shared Private APIs | Inspect API routes | **PASS** | Zero internal inter-service coupling. |
 | 6.4 | Contextual Referral Linking | Click referral buttons | **PASS** | Direct links with transparent attribution parameters (`utm_source`, `ref_feature`). |
-| 6.5 | STARX FLOW Codebase Safety | Inspect `C:\Web Apps\starx-flow` | **PASS** | Repository remains untouched and completely decoupled. |
+| 6.5 | [External Product] Codebase Safety | Inspect `C:\Web Apps\[External Product]` | **PASS** | Repository remains untouched and completely decoupled. |
 
 ---
 

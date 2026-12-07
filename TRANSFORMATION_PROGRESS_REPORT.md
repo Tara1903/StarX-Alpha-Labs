@@ -20,7 +20,7 @@ The company operates under the primary tagline:
 ### Core Strategic Shift
 - **Custom-First Model:** Customers visit the central portal, explore bespoke engineering capabilities across 6 technology practices and 12 vertical industries, conceptualize their digital product in the interactive StarX Design Studio, and obtain guaranteed milestone proposals.
 - **Retirement of Commodity Demos:** The public Demo Center (`/demos/*`) and Video Station have been decommissioned from active marketing. All incoming legacy links are routed via 301/308 permanent redirects directly into the **StarX Design Studio** (`/design-studio`).
-- **Decoupled Flagship:** **STARX FLOW** remains an independent AI Business OS deployed separately (`https://flow.starx.io/` / `https://starx-flow.runs-on.dev/`) with independent cloud infrastructure and zero shared database or authentication.
+- **Decoupled Flagship:** **[External Product]** remains an independent AI Business OS deployed separately (`https://flow.starx.io/` / `[removed external product URL]`) with independent cloud infrastructure and zero shared database or authentication.
 - **Internal Forge:** StarX Forge is retained exclusively as an internal engineering workspace under `/admin/forge`.
 
 ---
@@ -76,7 +76,7 @@ Implemented in `src/data/industries.ts`, `src/app/industries/page.tsx`, and dyna
 ## 5. Homepage & Global Navigation Architecture
 
 - **Navbar (`src/components/marketing/Navbar.tsx`):**
-  - Canonical links: `Home`, `Divisions (6)`, `Design Studio (AI Studio)`, `Industries (12)`, `STARX FLOW (AI OS)`, `Estimator`, `Pricing`, `Company`.
+  - Canonical links: `Home`, `Divisions (6)`, `Design Studio (AI Studio)`, `Industries (12)`, `[External Product] (AI OS)`, `Estimator`, `Pricing`, `Company`.
   - Zero dead links to `/demos` or `/video-station`.
 - **Footer (`src/components/marketing/Footer.tsx`):**
   - Full catalog of all 6 Canonical Technology Divisions.

@@ -5,7 +5,7 @@
 **New Official Brand:** StarX Alpha Labs  
 **Short Brand Reference:** StarX Alpha  
 **Category:** Technology and Software Engineering Company  
-**Ecosystem Policy:** Strict Decoupling and Protection of Independent STARX FLOW Product Identity  
+**Ecosystem Policy:** Strict Decoupling and Protection of Independent [External Product] Product Identity  
 
 ---
 
@@ -28,7 +28,7 @@ Every customer-facing, architectural, metadata, and legal touchpoint across the 
   - `description`: Baseline positioning: *"StarX Alpha Labs is a technology and software engineering company building modern digital products, intelligent applications and custom technology solutions for businesses."*
   - `contact.email`: Updated to `contact@starxalphalabs.io`
 - `src/lib/ecosystem.ts`:
-  - Updated ecosystem policy documentation to explicitly enforce StarX Alpha Labs and STARX FLOW separation.
+  - Updated ecosystem policy documentation to explicitly enforce StarX Alpha Labs and [External Product] separation.
   - Attribution query parameter updated to `utm_source=starx_alpha_labs`.
 - `src/app/layout.tsx`:
   - Metadata title template: `%s | StarX Alpha Labs`.
@@ -50,13 +50,13 @@ Every customer-facing, architectural, metadata, and legal touchpoint across the 
 - `src/components/marketing/Footer.tsx`:
   - Brand header updated to `STARX ALPHA LABS`.
   - Live system node updated to `StarX Alpha Architecture: Fully Operational`.
-  - Copyright statement updated: `© 2026 StarX Alpha Labs. All rights reserved. Decoupled from STARX FLOW.`
+  - Copyright statement updated: `© 2026 StarX Alpha Labs. All rights reserved. Decoupled from [External Product].`
 - `src/components/marketing/HeroSection.tsx`:
   - Live architecture telemetry link updated to `starx-alpha-labs://production-telemetry`.
 - `src/components/marketing/CompanyIntro.tsx`:
   - Incorporated complete official brand positioning: *"StarX Alpha Labs is a technology and software engineering company building modern digital products, intelligent applications and custom technology solutions for businesses..."*
 - `src/components/marketing/EcosystemSection.tsx`:
-  - Updated narrative: *"While StarX Alpha Labs engineers bespoke software, custom platforms, and proprietary AI integrations, the independently operated product STARX FLOW provides an all-in-one commercial automation platform..."*
+  - Updated narrative: *"While StarX Alpha Labs engineers bespoke software, custom platforms, and proprietary AI integrations, the independently operated product [External Product] provides an all-in-one commercial automation platform..."*
 - `src/app/design-system/page.tsx`:
   - Wordmark updated to `STARX ALPHA LABS`.
   - Typography showcase updated to StarX Alpha Labs.
@@ -107,11 +107,11 @@ Every customer-facing, architectural, metadata, and legal touchpoint across the 
 
 ---
 
-## 3. STRICT STARX FLOW PROTECTION VERIFICATION
+## 3. STRICT [External Product] PROTECTION VERIFICATION
 
-1. **Brand Separation**: `STARX FLOW` was **not** renamed or modified. Its distinct identity is preserved across all hyperlinks, ecosystem cards, and footer links.
+1. **Brand Separation**: `[External Product]` was **not** renamed or modified. Its distinct identity is preserved across all hyperlinks, ecosystem cards, and footer links.
 2. **Infrastructure Independence**: No shared database schemas, foreign keys, authentication sessions, or cookies.
-3. **Decoupled Outage Safety**: Zero runtime API dependencies between StarX Alpha Labs and STARX FLOW.
+3. **Decoupled Outage Safety**: Zero runtime API dependencies between StarX Alpha Labs and [External Product].
 4. **Attribution Only**: Cross-platform navigation uses non-sensitive query parameters (`ref_feature`, `utm_source=starx_alpha_labs`).
 
 ---
